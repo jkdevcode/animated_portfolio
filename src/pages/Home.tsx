@@ -1,11 +1,16 @@
-import React from 'react'
+// import React from 'react'
+import NavbarSection from "../components/Navbar";
+import '../index.css';
 
 function Home() {
   return (
     <>
-      <h1>Hi...</h1>
+      <main className="dark text-foreground bg-background min-h-screen">
+        <NavbarSection />
+      <h1 className="text-white text-3xl text-center">Hello home</h1>
+      </main>
     </>
-  )
+  );
 }
 
-export default Home
+export default Home;

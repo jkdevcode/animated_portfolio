@@ -3,4 +3,5 @@ export type ProfileModel = {
   title: string;
   interests: string;
   img: string;
-}
+  imgHover: string;
+};

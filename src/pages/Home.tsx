@@ -1,10 +1,15 @@
 import { useEffect } from "react";
+// components
 import NavbarSection from "../components/Navbar";
 import ProfileSection from "../components/ProfileSection";
 import AboutMeSection from "../components/AboutMeSection";
+import LanguagesSection from "../components/LanguagesSection";
+// animations
 import HomeAnimations from "../utils/HomeSectionAnimations";
 
+
 function Home() {
+
   useEffect(() => {
     const mq = window.matchMedia("(min-width: 1024px)");
 
@@ -15,6 +20,7 @@ function Home() {
       HomeAnimations.mobileAnimation();
     }
   }, []);
+
   return (
     <>
       <main className="dark text-foreground bg-background min-h-screen">
@@ -25,6 +31,8 @@ function Home() {
         <ProfileSection />
           {/* About me */}
        <AboutMeSection />
+
+       <LanguagesSection />
         </div>
       </main>
     </>

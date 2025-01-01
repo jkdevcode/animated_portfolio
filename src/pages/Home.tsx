@@ -4,6 +4,7 @@ import NavbarSection from "../components/Navbar";
 import ProfileSection from "../components/ProfileSection";
 import AboutMeSection from "../components/AboutMeSection";
 import LanguagesSection from "../components/LanguagesSection";
+import Footer from "../components/Footer";
 // animations
 import HomeAnimations from "../utils/HomeSectionAnimations";
 
@@ -31,6 +32,8 @@ function Home() {
           <AboutMeSection />
           {/* Languages */}
           <LanguagesSection />
+          {/* Footer */}
+          <Footer />
         </div>
       </main>
     </>

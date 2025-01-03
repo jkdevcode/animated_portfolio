@@ -10,30 +10,36 @@ import {
   SwaggerSVG,
   TailwindSVG,
   TypescriptSVG,
+  LaravelSVG,
+  AxiosSVG,
 } from "../assets/icons";
 import { ProjectModel } from "../models/ProjectsModels";
 
 export const ProjectList: ProjectModel[] = [
   {
     icon: <ShadcnLandingSVG />,
-    title: ". . .",
+    title: "Users-list",
     subtitle: ". . .",
     technologies: [
       {
-        name: "TypeScript",
-        icon: <TypescriptSVG color="#3178C6" size={16} />,
+        name: "Laravel",
+        icon: <LaravelSVG color="#f55240" size={16} />,
+      },
+      {
+        name: "Axios",
+        icon: <AxiosSVG color="#06B6D4" size={16} />,
       },
       {
         name: "Tailwind",
         icon: <TailwindSVG color="#06B6D4" size={16} />,
       },
+    
     ],
-    description: "Lorem ipsum dolor sit, amet consectetur adipisicing elit. Inventore assumenda dolorem numquam, corrupti quam ipsa harum vel minima deserunt excepturi commodi.",
-    imgUrl:
-      "",
-    videoUrl: "",
-    githubUrl: "https://github.com/josedvargas31/",
-    websiteUrl: "https://dariozamora.vercel.app/",
+    description:"Este panel, desarrollado con Laravel 11, es la herramienta ideal para desarrolladores que buscan optimizar la gestión de usuarios en sus aplicaciones. Su interfaz intuitiva y funcionalidades completas permiten crear, modificar y eliminar registros de manera rápida y segura.",
+    imgUrl: "videos/laravel-users.png",
+    videoUrl: "videos/laravel-users.mp4",
+    githubUrl: "https://github.com/josedvargas31/crudLaravel",
+    websiteUrl: "NONE",
   },
   {
     icon: <ShadcnLandingSVG />,

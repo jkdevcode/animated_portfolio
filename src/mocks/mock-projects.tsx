@@ -12,6 +12,7 @@ import {
   TypescriptSVG,
   LaravelSVG,
   AxiosSVG,
+  AngularSVG,
 } from "../assets/icons";
 import { ProjectModel } from "../models/ProjectsModels";
 
@@ -35,7 +36,7 @@ export const ProjectList: ProjectModel[] = [
       },
     
     ],
-    description:"Este panel, desarrollado con Laravel 11, es la herramienta ideal para desarrolladores que buscan optimizar la gestión de usuarios en sus aplicaciones. Su interfaz intuitiva y funcionalidades completas permiten crear, modificar y eliminar registros de manera rápida y segura.",
+    description:"Sistema web dinamico que busca optimizar la gestión de usuarios en sus aplicaciones. Su interfaz intuitiva y funcionalidades completas permiten crear, modificar y eliminar registros de manera rápida y segura.",
     imgUrl: "videos/laravel-users.png",
     videoUrl: "videos/laravel-users.mp4",
     githubUrl: "https://github.com/josedvargas31/crudLaravel",
@@ -43,12 +44,12 @@ export const ProjectList: ProjectModel[] = [
   },
   {
     icon: <ShadcnLandingSVG />,
-    title: ". . .",
+    title: "To-do-list",
     subtitle: ". . .",
     technologies: [
       {
-        name: "React",
-        icon: <ReactSVG color="#61DAFB" size={16} />,
+        name: "Angular",
+        icon: <AngularSVG color="#ff3333" size={16} />,
       },
 
       {
@@ -60,12 +61,11 @@ export const ProjectList: ProjectModel[] = [
         icon: <TailwindSVG color="#06B6D4" size={16} />,
       },
     ],
-    description:
-      "Lorem ipsum dolor sit, amet consectetur adipisicing elit. Inventore assumenda dolorem numquam, corrupti quam ipsa harum vel minima deserunt excepturi commodi.",
-    imgUrl: "",
-    videoUrl: "",
-    githubUrl: "https://github.com/josedvargas31/",
-    websiteUrl: "https://dariozamora.vercel.app/",
+    description: "Proecto de tareas personalizable. La aplicación permite agregar, eliminar y visualizar tareas de manera sencilla. Además, cuenta con un diseño moderno y responsive que mejora la experiencia del usuario en cualquier dispositivo.",
+    imgUrl: "videos/to-do-list.png",
+    videoUrl: "videos/to-do-list.mp4",
+    githubUrl: "https://github.com/josedvargas31/pending_tasks_react_ts",
+    websiteUrl: "https://josedvargas31.github.io/pending_tasks_react_ts",
   },
   {
     icon: <MagentaKitchenSVG />,

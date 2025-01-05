@@ -1,6 +1,6 @@
 import {
   CSSSVG,
-  ExpressSVG,
+  // ExpressSVG,
   JavascriptSVG,
   MagentaKitchenSVG,
   ReactHookFormSVG,
@@ -13,13 +13,15 @@ import {
   LaravelSVG,
   AxiosSVG,
   AngularSVG,
+  NestJsSVG,
+  PrismaSVG,
 } from "../assets/icons";
 import { ProjectModel } from "../models/ProjectsModels";
 
 export const ProjectList: ProjectModel[] = [
   {
     icon: <ShadcnLandingSVG />,
-    title: "Users-list",
+    title: "Users List",
     subtitle: ". . .",
     technologies: [
       {
@@ -34,9 +36,9 @@ export const ProjectList: ProjectModel[] = [
         name: "Tailwind",
         icon: <TailwindSVG color="#06B6D4" size={16} />,
       },
-    
     ],
-    description:"Sistema web dinamico que busca optimizar la gestión de usuarios en sus aplicaciones. Su interfaz intuitiva y funcionalidades completas permiten crear, modificar y eliminar registros de manera rápida y segura.",
+    description:
+      "Sistema web dinamico que busca optimizar la gestión de usuarios en sus aplicaciones. Su interfaz intuitiva y funcionalidades completas permiten crear, modificar y eliminar registros de manera rápida y segura.",
     imgUrl: "videos/laravel-users.png",
     videoUrl: "videos/laravel-users.mp4",
     githubUrl: "https://github.com/josedvargas31/crudLaravel",
@@ -44,7 +46,7 @@ export const ProjectList: ProjectModel[] = [
   },
   {
     icon: <ShadcnLandingSVG />,
-    title: "To-do-list",
+    title: "To Do List",
     subtitle: ". . .",
     technologies: [
       {
@@ -61,7 +63,8 @@ export const ProjectList: ProjectModel[] = [
         icon: <TailwindSVG color="#06B6D4" size={16} />,
       },
     ],
-    description: "Proecto de tareas personalizable. La aplicación permite agregar, eliminar y visualizar tareas de manera sencilla. Además, cuenta con un diseño moderno y responsive que mejora la experiencia del usuario en cualquier dispositivo.",
+    description:
+      "Proecto de tareas personalizable. La aplicación permite agregar, eliminar y visualizar tareas de manera sencilla. Además, cuenta con un diseño moderno y responsive que mejora la experiencia del usuario en cualquier dispositivo.",
     imgUrl: "videos/to-do-list.png",
     videoUrl: "videos/to-do-list.mp4",
     githubUrl: "https://github.com/josedvargas31/pending_tasks_react_ts",
@@ -119,20 +122,24 @@ export const ProjectList: ProjectModel[] = [
   },
   {
     icon: <ShopApiSVG />,
-    title: "API",
+    title: "Task API",
     subtitle: "Tasks back-end",
     technologies: [
       {
-        name: "JavaScript",
-        icon: <JavascriptSVG color="#F7DF1E" size={16} />,
+        name: "NestJs",
+        icon: <NestJsSVG color="#E0234E" size={16} />,
       },
       {
         name: "TypeScript",
         icon: <TypescriptSVG color="#3178C6" size={16} />,
       },
       {
-        name: "Express",
-        icon: <ExpressSVG color="#000000" size={16} />,
+        name: "JavaScript",
+        icon: <JavascriptSVG color="#F7DF1E" size={16} />,
+      },
+      {
+        name: "Prisma",
+        icon: <PrismaSVG color="#D2D2D2" size={16} />,
       },
       {
         name: "Swagger",
@@ -140,10 +147,10 @@ export const ProjectList: ProjectModel[] = [
       },
     ],
     description:
-      "Lorem ipsum dolor sit, amet consectetur adipisicing elit. Inventore assumenda dolorem numquam, corrupti quam ipsa harum vel minima deserunt excepturi commodi.",
-    imgUrl: "",
+      "Proyecto de gestión de tareas desarrollada en NestJS con Prisma como ORM, que permite realizar operaciones CRUD (Crear, Leer, Actualizar y Eliminar) de manera intuitiva. Incluye una API RESTful completamente documentada con Swagger para facilitar su integración con otros sistemas.",
+    imgUrl: "videos/exampletwo.webp",
     videoUrl: "",
-    githubUrl: "https://github.com/josedvargas31/",
+    githubUrl: "https://github.com/josedvargas31/nestjs-tasks-crud",
     websiteUrl: "NONE",
   },
 ];

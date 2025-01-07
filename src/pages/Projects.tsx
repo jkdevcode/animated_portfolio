@@ -7,9 +7,10 @@ import { ProjectModel } from "../models/ProjectsModels";
 function Projects() {
   return (
     <>
-      <main className=" dark text-foreground bg-background  flex flex-col gap-2">
+      <main className=" dark text-foreground bg-background min-h-screen px-3 sm:px-3 xl:px-20">
+      {/* <div className=" dark text-foreground bg-background min-h-screen px-6 sm:px-10 md:px-16 lg:px-40 xl:px-60"> */}
         <NavbarSection />
-        <div className="max-w-6xl m-auto overflow-hidden 2xl:overflow-visible">
+        <div className="flex flex-col gap-20 pt-10">
           
           {ProjectList.map((project: ProjectModel) => (
             <ProjectsSection
@@ -17,8 +18,8 @@ function Projects() {
               {...project}
             />
           ))}
-          <Footer />
         </div>
+          <Footer />
       </main>
     </>
   );

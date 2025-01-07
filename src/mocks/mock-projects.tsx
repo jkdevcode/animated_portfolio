@@ -86,8 +86,8 @@ export const ProjectList: ProjectModel[] = [
     ],
     description:
       "Lorem ipsum dolor sit, amet consectetur adipisicing elit. Inventore assumenda dolorem numquam, corrupti quam ipsa harum vel minima deserunt excepturi commodi.",
-    imgUrl: "",
-    videoUrl: "",
+    imgUrl: "videos/shadcn-landing-page.webp",
+    videoUrl: "videos/shadcn-landing-page.mp4",
     githubUrl: "https://github.com/josedvargas31/",
     websiteUrl: "https://dariozamora.vercel.app/",
   },
@@ -115,8 +115,8 @@ export const ProjectList: ProjectModel[] = [
     ],
     description:
       "Lorem ipsum dolor sit, amet consectetur adipisicing elit. Inventore assumenda dolorem numquam, corrupti quam ipsa harum vel minima deserunt excepturi commodi.",
-    imgUrl: "",
-    videoUrl: "",
+    imgUrl: "videos/loco.mp4",
+    videoUrl: "videos/loco.mp4",
     githubUrl: "https://github.com/josedvargas31/",
     websiteUrl: "https://dariozamora.vercel.app/",
   },
@@ -148,7 +148,7 @@ export const ProjectList: ProjectModel[] = [
     ],
     description:
       "Proyecto de gestión de tareas desarrollada en NestJS con Prisma como ORM, que permite realizar operaciones CRUD (Crear, Leer, Actualizar y Eliminar) de manera intuitiva. Incluye una API RESTful completamente documentada con Swagger para facilitar su integración con otros sistemas.",
-    imgUrl: "videos/exampletwo.webp",
+    imgUrl: "videos/nestjs-tasks.png",
     videoUrl: "",
     githubUrl: "https://github.com/josedvargas31/nestjs-tasks-crud",
     websiteUrl: "NONE",

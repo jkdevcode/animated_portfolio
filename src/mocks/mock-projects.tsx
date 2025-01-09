@@ -1,9 +1,9 @@
 import {
   CSSSVG,
-  // ExpressSVG,
+  ExpressSVG,
   JavascriptSVG,
   MagentaKitchenSVG,
-  ReactHookFormSVG,
+  MysqlSVG,
   ReactSVG,
   ShadcnLandingSVG,
   ShopApiSVG,
@@ -15,6 +15,7 @@ import {
   AngularSVG,
   NestJsSVG,
   PrismaSVG,
+  NextUISVG,
 } from "../assets/icons";
 import { ProjectModel } from "../models/ProjectsModels";
 
@@ -93,29 +94,45 @@ export const ProjectList: ProjectModel[] = [
   },
   {
     icon: <ShadcnLandingSVG />,
-    title: ". . .",
+    title: "Purrfect Match",
     subtitle: ". . .",
     technologies: [
-      {
-        name: "JavaScript",
-        icon: <JavascriptSVG color="#F7DF1E" size={16} />,
-      },
       {
         name: "React",
         icon: <ReactSVG color="#61DAFB" size={16} />,
       },
       {
-        name: "TypeScript",
-        icon: <TypescriptSVG color="#3178C6" size={16} />,
+        name: "React Native",
+        icon: <ReactSVG color="#61DAFB" size={16} />,
       },
       {
-        name: "React Hook Form",
-        icon: <ReactHookFormSVG color="#EC5990" size={16} />,
+        name: "Tailwind",
+        icon: <TailwindSVG color="#06B6D4" size={16} />,
+      },
+      {
+        name: "NextUI",
+        icon: <NextUISVG color="#000000" size={16} />,
+      },
+      {
+        name: "JavaScript",
+        icon: <JavascriptSVG color="#F7DF1E" size={16} />,
+      },
+      {
+        name: "Express",
+        icon: <ExpressSVG color="#000000" size={16} />,
+      },
+      {
+        name: "Axios",
+        icon: <AxiosSVG color="#06B6D4" size={16} />,
+      },
+      {
+        name: "MySQL",
+        icon: <MysqlSVG color="" size={30} />,
       },
     ],
     description:
-      "Lorem ipsum dolor sit, amet consectetur adipisicing elit. Inventore assumenda dolorem numquam, corrupti quam ipsa harum vel minima deserunt excepturi commodi.",
-    imgUrl: "videos/loco.mp4",
+      "Proyecto que facilita la adopción de mascotas, permitiendo a los usuarios adoptar y a los administradores gestionar registros y adopciones. Incluye notificaciones y gráficos sobre el estado de las mascotas.",
+    imgUrl: "videos/adopt-pets.png",
     videoUrl: "videos/loco.mp4",
     githubUrl: "https://github.com/josedvargas31/",
     websiteUrl: "https://dariozamora.vercel.app/",

@@ -34,7 +34,7 @@ function ProjectsSection(project: ProjectModel) {
 
   return (
     <>
-      <div className="grid grid-row-2 lg:grid-rows-4 grid-cols-4 gap-5 pb-4 overflow-hidden">
+      <div className="grid grid-row-2 lg:grid-rows-4 grid-cols-4 gap-5 overflow-hidden">
         <div className="flex lg:hidden items-center col-span-full lg:row-start-1 lg:row-end-2 lg:col-start-1 lg:col-end-5 text-3xl font-bold text-white opacity-0 titleSection mobile-animation">
           <span className="bg-[#303036] p-2 rounded-md mr-2"> {icon}</span>
           {title}

@@ -1,4 +1,5 @@
 import {
+  HTMLSVG,
   CSSSVG,
   ExpressSVG,
   JavascriptSVG,
@@ -10,9 +11,9 @@ import {
   SwaggerSVG,
   TailwindSVG,
   TypescriptSVG,
-  LaravelSVG,
+  // LaravelSVG,
+  // AngularSVG,
   AxiosSVG,
-  AngularSVG,
   NestJsSVG,
   PrismaSVG,
   NextUISVG,
@@ -21,76 +22,29 @@ import { ProjectModel } from "../models/ProjectsModels";
 
 export const ProjectList: ProjectModel[] = [
   {
-    icon: <ShadcnLandingSVG />,
-    title: "Users List",
-    subtitle: ". . .",
-    technologies: [
-      {
-        name: "Laravel",
-        icon: <LaravelSVG color="#f55240" size={16} />,
-      },
-      {
-        name: "Axios",
-        icon: <AxiosSVG color="#06B6D4" size={16} />,
-      },
-      {
-        name: "Tailwind",
-        icon: <TailwindSVG color="#06B6D4" size={16} />,
-      },
-    ],
-    description:
-      "Sistema web dinamico que busca optimizar la gestión de usuarios en sus aplicaciones. Su interfaz intuitiva y funcionalidades completas permiten crear, modificar y eliminar registros de manera rápida y segura.",
-    imgUrl: "videos/laravel-users.png",
-    videoUrl: "videos/laravel-users.mp4",
-    githubUrl: "https://github.com/josedvargas31/crudLaravel",
-    websiteUrl: "NONE",
-  },
-  {
-    icon: <ShadcnLandingSVG />,
-    title: "To Do List",
-    subtitle: ". . .",
-    technologies: [
-      {
-        name: "Angular",
-        icon: <AngularSVG color="#ff3333" size={16} />,
-      },
-
-      {
-        name: "TypeScript",
-        icon: <TypescriptSVG color="#3178C6" size={16} />,
-      },
-      {
-        name: "Tailwind",
-        icon: <TailwindSVG color="#06B6D4" size={16} />,
-      },
-    ],
-    description:
-      "Proecto de tareas personalizable. La aplicación permite agregar, eliminar y visualizar tareas de manera sencilla. Además, cuenta con un diseño moderno y responsive que mejora la experiencia del usuario en cualquier dispositivo.",
-    imgUrl: "videos/to-do-list.png",
-    videoUrl: "videos/to-do-list.mp4",
-    githubUrl: "https://github.com/josedvargas31/pending_tasks_react_ts",
-    websiteUrl: "https://josedvargas31.github.io/pending_tasks_react_ts",
-  },
-  {
     icon: <MagentaKitchenSVG />,
-    title: ". . .",
+    title: "Mi sitio web",
     subtitle: ". . .",
     technologies: [
       {
-        name: "React",
-        icon: <ReactSVG color="#61DAFB" size={16} />,
+        name: "HTML",
+        icon: <HTMLSVG color="#FF5225" size={16} />,
       },
       {
-        name: "CSS Modules",
+        name: "CSS",
         icon: <CSSSVG color="#1572B6" size={16} />,
       },
+      {
+        name: "JavaScript",
+        icon: <JavascriptSVG color="#F7DF1E" size={16} />,
+      },
     ],
     description:
-      "Lorem ipsum dolor sit, amet consectetur adipisicing elit. Inventore assumenda dolorem numquam, corrupti quam ipsa harum vel minima deserunt excepturi commodi.",
-    imgUrl: "videos/shadcn-landing-page.webp",
-    videoUrl: "videos/shadcn-landing-page.mp4",
-    githubUrl: "https://github.com/josedvargas31/",
-    websiteUrl: "https://dariozamora.vercel.app/",
+      "Proyecto que muestra mis habilidades en diseño y desarrollo web, destacando conceptos como tipografía, diseño en grid, formularios interactivos y un carrito de compras funcional.",
+    imgUrl: "videos/mi-sitio-web.png",
+    videoUrl: "videos/mi-sitio-web.mp4",
+    githubUrl: "https://github.com/josedvargas31/my-sitio-web/",
+    websiteUrl: "https://josedvargas31.github.io/my-sitio-web/",
   },
   {
     icon: <ShadcnLandingSVG />,
@@ -134,8 +88,33 @@ export const ProjectList: ProjectModel[] = [
       "Proyecto que facilita la adopción de mascotas, permitiendo a los usuarios adoptar y a los administradores gestionar registros y adopciones. Incluye notificaciones y gráficos sobre el estado de las mascotas.",
     imgUrl: "videos/adopt-pets.png",
     videoUrl: "videos/loco.mp4",
-    githubUrl: "https://github.com/josedvargas31/",
-    websiteUrl: "https://dariozamora.vercel.app/",
+    githubUrl: "https://github.com/josedvargas31/PurrfectMatch_full_app",
+    websiteUrl: "NONE",
+  },
+  {
+    icon: <ShadcnLandingSVG />,
+    title: "To Do List",
+    subtitle: ". . .",
+    technologies: [
+      {
+        name: "React",
+        icon: <ReactSVG color="#61DAFB" size={16} />,
+      },
+      {
+        name: "TypeScript",
+        icon: <TypescriptSVG color="#3178C6" size={16} />,
+      },
+      {
+        name: "Tailwind",
+        icon: <TailwindSVG color="#06B6D4" size={16} />,
+      },
+    ],
+    description:
+      "Proyecto de tareas personalizable. La aplicación permite agregar, eliminar y visualizar tareas de manera sencilla. Además, cuenta con un diseño moderno y responsive que mejora la experiencia del usuario en cualquier dispositivo.",
+    imgUrl: "videos/to-do-list.png",
+    videoUrl: "videos/to-do-list.mp4",
+    githubUrl: "https://github.com/josedvargas31/pending_tasks_react_ts",
+    websiteUrl: "https://josedvargas31.github.io/pending_tasks_react_ts",
   },
   {
     icon: <ShopApiSVG />,
@@ -164,10 +143,35 @@ export const ProjectList: ProjectModel[] = [
       },
     ],
     description:
-      "Proyecto de gestión de tareas desarrollada en NestJS con Prisma como ORM, que permite realizar operaciones CRUD (Crear, Leer, Actualizar y Eliminar) de manera intuitiva. Incluye una API RESTful completamente documentada con Swagger para facilitar su integración con otros sistemas.",
+      "Proyecto de gestión de tareas en NestJS con Prisma, que permite operaciones CRUD de manera intuitiva. Incluye una API RESTful documentada con Swagger para facilitar la integración con otros sistemas.",
     imgUrl: "videos/nestjs-tasks.png",
     videoUrl: "",
     githubUrl: "https://github.com/josedvargas31/nestjs-tasks-crud",
     websiteUrl: "NONE",
   },
+  // {
+  //   icon: <ShadcnLandingSVG />,
+  //   title: "Users List",
+  //   subtitle: ". . .",
+  //   technologies: [
+  //     {
+  //       name: "Laravel",
+  //       icon: <LaravelSVG color="#f55240" size={16} />,
+  //     },
+  //     {
+  //       name: "Axios",
+  //       icon: <AxiosSVG color="#06B6D4" size={16} />,
+  //     },
+  //     {
+  //       name: "Tailwind",
+  //       icon: <TailwindSVG color="#06B6D4" size={16} />,
+  //     },
+  //   ],
+  //   description:
+  //     "Sistema web dinamico que busca optimizar la gestión de usuarios en sus aplicaciones. Su interfaz intuitiva y funcionalidades completas permiten crear, modificar y eliminar registros de manera rápida y segura.",
+  //   imgUrl: "videos/laravel-users.png",
+  //   videoUrl: "videos/laravel-users.mp4",
+  //   githubUrl: "https://github.com/josedvargas31/crudLaravel",
+  //   websiteUrl: "NONE",
+  // },
 ];

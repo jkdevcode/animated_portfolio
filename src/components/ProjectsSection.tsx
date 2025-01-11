@@ -8,6 +8,7 @@ import { ProjectModel, TechnologyType } from "../models/ProjectsModels";
 // import { GithubSVG, LinkSVG } from "./icons";
 import { GithubSVG, LinkSVG } from "../assets/icons";
 import ProjectsSectionAnimations from "../utils/ProjectsSectionAnimations";
+import { motion } from "framer-motion";
 
 function ProjectsSection(project: ProjectModel) {
   const {
@@ -34,18 +35,32 @@ function ProjectsSection(project: ProjectModel) {
 
   return (
     <>
-      <div className="grid grid-row-2 lg:grid-rows-4 grid-cols-4 gap-5 overflow-hidden">
-        <div className="flex lg:hidden items-center col-span-full lg:row-start-1 lg:row-end-2 lg:col-start-1 lg:col-end-5 text-3xl font-bold text-white opacity-0 titleSection mobile-animation">
+     <div className="grid grid-cols-4 gap-5 pb-4 overflow-hidden">
+
+        <div className="flex lg:hidden items-center col-span-full lg:row-start-1 lg:row-end-2 lg:col-start-1 lg:col-end-5 text-3xl font-bold text-white opacity-0 titleSection mobile-animation ">
           <span className="bg-[#303036] p-2 rounded-md mr-2"> {icon}</span>
           {title}
         </div>
 
-        <div className="col-span-full lg:row-start-1 lg:row-end-4 lg:col-start-1 lg:col-end-3 opacity-0 videoSection mobile-animation ">
+        <motion.div
+           className="col-span-full lg:row-start-1 lg:row-end-4 lg:col-start-1 lg:col-end-3 relative overflow-hidden rounded-xl opacity-0 videoSection mobile-animation"
+          initial={{ padding: "0px" }} // Sin borde gris inicial
+          whileHover={{
+            padding: "15px", // Contenedor se reduce con un espacio gris
+            backgroundColor: "#050505", // Fondo gris (Tailwind: bg-gray-200)
+          }}
+          transition={{
+            type: "spring",
+            stiffness: 200,
+            damping: 20,
+          }} // Suaviza la animación
+        >
+          {/* Video */}
           <video
-            className="rounded-xl  border-1 border-[#212121]"
+            className="rounded-xl"
             style={{
               width: "100%",
-              height: "95%",
+              height: "100%",
               objectFit: "cover",
             }}
             autoPlay
@@ -54,9 +69,9 @@ function ProjectsSection(project: ProjectModel) {
             poster={imgUrl}
             src={videoUrl}
           ></video>
-        </div>
+        </motion.div>
 
-        <Card className="col-span-full lg:row-start-1 lg:row-end-3 lg:col-start-3 lg:col-end-5 lg:min-h-[250px] opacity-0 mobile-animation descriptionCard">
+       <Card className="col-span-full lg:row-start-1 lg:row-end-3 lg:col-start-3 lg:col-end-5 lg:min-h-64 opacity-0 mobile-animation descriptionCard">
           <CardBody className="text-gray-400 text-lg flex justify-between gap-4">
             <div className="hidden lg:flex col-span-full lg:row-start-1 lg:row-end-2 lg:col-start-1 lg:col-end-5 text-3xl font-bold text-white opacity-0 mobile-animation titleSection">
               <span className="bg-[#303036] p-2 rounded-md mr-2"> {icon}</span>
@@ -82,7 +97,7 @@ function ProjectsSection(project: ProjectModel) {
           isHoverable
           className={`${
             websiteUrl === "NONE" && "hidden"
-          } col-span-2 lg:row-start-3 lg:row-end-4 lg:col-start-3 lg:max-h-24 lg:col-end-4 opacity-0 githubUrlCard mobile-animation`}
+          } col-span-2 lg:row-start-3 lg:row-end-4 lg:max-h-24 lg:col-start-3 lg:col-end-4 opacity-0 githubUrlCard mobile-animation`}
         >
           <Link
             to={websiteUrl}
@@ -126,3 +141,21 @@ function ProjectsSection(project: ProjectModel) {
   );
 }
 export default ProjectsSection;
+
+{
+  /* <div className="col-span-full lg:row-start-1 lg:row-end-4 lg:col-start-1 lg:col-end-3 opacity-0 videoSection mobile-animation ">
+          <video
+            className="rounded-xl"
+            style={{
+              width: "100%",
+              height: "95%",
+              objectFit: "cover",
+            }}
+            autoPlay
+            loop
+            playsInline
+            poster={imgUrl}
+            src={videoUrl}
+          ></video>
+        </div> */
+}

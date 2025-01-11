@@ -19,12 +19,13 @@ const videoAnimation = () => {
       info.target,
       {
         opacity: [0, 0.2, 0.8, 1],
-        // transform: ["translateY(100px) ", "none"],
+        transform: ["translateY(100px)", "translateY(-10px)", "translateY(0)"],
       },
-      { duration: 0.5, delay: 0.2 }
+      { duration: 1, easing: "easeOutBounce" }
     );
   });
 };
+
 
 const descriptionAnimation = () => {
   inView(".descriptionCard", (info) => {

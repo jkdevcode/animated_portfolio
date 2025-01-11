@@ -7,6 +7,7 @@ import LanguagesSection from "../components/LanguagesSection";
 import Footer from "../components/Footer";
 // animations
 import HomeAnimations from "../utils/HomeSectionAnimations";
+import MulticursorAnimation from "../utils/MulticursorAnimation";
 
 function Home() {
   useEffect(() => {
@@ -34,6 +35,9 @@ function Home() {
           <LanguagesSection />
           {/* Footer */}
           <Footer />
+        </div>
+        <div className="fixed inset-0 pointer-events-none z-50">
+          <MulticursorAnimation />
         </div>
       </main>
     </>

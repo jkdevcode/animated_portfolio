@@ -19,8 +19,8 @@ function Projects() {
             />
           ))}
         </div>
-        <Footer />
-        <div className="fixed inset-0 pointer-events-none z-50">
+          <Footer />
+          <div className="fixed inset-0 pointer-events-none z-50">
           <MulticursorAnimation />
         </div>
       </main>

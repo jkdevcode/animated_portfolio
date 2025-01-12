@@ -3,6 +3,7 @@ import NavbarSection from "../components/Navbar";
 import ProjectsSection from "../components/ProjectsSection";
 import { ProjectList } from "../mocks/mock-projects";
 import { ProjectModel } from "../models/ProjectsModels";
+import MulticursorAnimation from "../utils/MulticursorAnimation";
 
 function Projects() {
   return (
@@ -20,6 +21,9 @@ function Projects() {
           ))}
         </div>
           <Footer />
+          <div className="fixed inset-0 pointer-events-none z-50">
+          <MulticursorAnimation />
+        </div>
       </main>
     </>
   );

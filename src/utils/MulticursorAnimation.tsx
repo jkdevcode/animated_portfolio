@@ -65,7 +65,7 @@ const CursorAnimation: React.FC = () => {
     >
       {/* Cursor principal (blanco) */}
       <motion.div
-        className="fixed w-4 h-4 rounded-full bg-white z-50"
+        className="fixed w-4 h-4 rounded-full dark:bg-white bg-slate-500 z-50"
         animate={{
           x: mousePosition.x - 10,
           y: mousePosition.y - 10,

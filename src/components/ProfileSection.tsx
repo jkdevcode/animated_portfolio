@@ -34,12 +34,12 @@ function ProfileSection() {
             </div>
 
             <FadeIn duration={2} delay={0.4}>
-              <h3 className="text-zinc-400 md:text-xl hover:text-slate-300 pb-2  font-semibold">
+              <h3 className="text-zinc-400 md:text-xl dark:hover:text-slate-300 hover:text-slate-700 pb-2  font-semibold">
                 {title}
               </h3>
             </FadeIn>
             <FadeIn duration={2} delay={0.6}>
-              <p className="text-zinc-400 md:text-sm hover:text-slate-300  font-semibold">
+              <p className="text-zinc-400 md:text-sm dark:hover:text-slate-300 hover:text-slate-700  font-semibold">
                 {interests}
               </p>
             </FadeIn>

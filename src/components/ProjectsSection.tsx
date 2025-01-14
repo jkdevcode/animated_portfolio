@@ -37,17 +37,17 @@ function ProjectsSection(project: ProjectModel) {
     <>
      <div className="grid grid-cols-4 gap-5 pb-4 overflow-hidden">
 
-        <div className="flex lg:hidden items-center col-span-full lg:row-start-1 lg:row-end-2 lg:col-start-1 lg:col-end-5 text-3xl font-bold text-white opacity-0 titleSection mobile-animation ">
-          <span className="bg-[#303036] p-2 rounded-md mr-2"> {icon}</span>
+        <div className="flex lg:hidden items-center col-span-full lg:row-start-1 lg:row-end-2 lg:col-start-1 lg:col-end-5 text-3xl font-bold dark:text-white text-gray-700 opacity-0 titleSection mobile-animation ">
+          <span className="dark:bg-[#303036] bg-[#F4F4F5] p-2 rounded-md mr-2"> {icon}</span>
           {title}
         </div>
 
         <motion.div
-           className="col-span-full lg:row-start-1 lg:row-end-4 lg:col-start-1 lg:col-end-3 relative overflow-hidden rounded-xl opacity-0 videoSection mobile-animation"
+           className="col-span-full lg:row-start-1 lg:row-end-4 lg:col-start-1 lg:col-end-3 relative overflow-hidden rounded-xl opacity-0 bg-[#F3F5F6] dark:bg-[#050505] videoSection mobile-animation"
           initial={{ padding: "0px" }} // Sin borde gris inicial
           whileHover={{
             padding: "15px", // Contenedor se reduce con un espacio gris
-            backgroundColor: "#050505", // Fondo gris (Tailwind: bg-gray-200)
+            // backgroundColor: "#050505",
           }}
           transition={{
             type: "spring",
@@ -73,8 +73,8 @@ function ProjectsSection(project: ProjectModel) {
 
        <Card className="col-span-full lg:row-start-1 lg:row-end-3 lg:col-start-3 lg:col-end-5 lg:min-h-64 opacity-0 mobile-animation descriptionCard">
           <CardBody className="text-gray-400 text-lg flex justify-between gap-4">
-            <div className="hidden lg:flex col-span-full lg:row-start-1 lg:row-end-2 lg:col-start-1 lg:col-end-5 text-3xl font-bold text-white opacity-0 mobile-animation titleSection">
-              <span className="bg-[#303036] p-2 rounded-md mr-2"> {icon}</span>
+            <div className="hidden lg:flex col-span-full lg:row-start-1 lg:row-end-2 lg:col-start-1 lg:col-end-5 text-3xl font-bold dark:text-white text-gray-700 opacity-0 mobile-animation titleSection">
+              <span className="dark:bg-[#303036] bg-[#F4F4F5] p-2 rounded-md mr-2"> {icon}</span>
               {title}
             </div>
             {description}

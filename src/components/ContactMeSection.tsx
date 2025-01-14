@@ -1,0 +1,94 @@
+import { Link } from "react-router-dom";
+import { Button } from "@nextui-org/button";
+import { Card, CardBody } from "@nextui-org/card";
+import { GithubSVG, LinkedInSVG, MailSVG } from "../assets/icons";
+import { ContactMeMock } from "../mocks/mock-contat-me";
+import { motion } from "framer-motion";
+
+function ContactMeSection() {
+  const { email, linkedIn, github } = ContactMeMock;
+  return (
+    <>
+      <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 max-w-4xl mx-auto items-center">
+        {/* Columna izquierda: Cards */}
+        <div className="flex flex-col gap-8 h-full">
+          <Card className="flex-grow opacity-0 mobile-animation emailCard">
+            <CardBody className="flex flex-row justify-center items-center gap-2">
+              <Button
+                onClick={() =>
+                  (location.href = `mailto:${email}?subject=Mail from your Portfolio`)
+                }
+                startContent={<MailSVG />}
+              >
+                {email}
+              </Button>
+            </CardBody>
+          </Card>
+
+          <Card
+            isHoverable
+            className="flex-grow cursor-pointer opacity-0 mobile-animation linkedInCard"
+          >
+            <Link
+              to={linkedIn}
+              rel="noopener noreferrer"
+              target="_blank"
+              className="h-full flex justify-center items-center"
+            >
+              <CardBody
+                className="flex justify-center items-center"
+                onClick={() => window.open(`${linkedIn}`, "_blank")}
+              >
+                <LinkedInSVG />
+              </CardBody>
+            </Link>
+          </Card>
+
+          <Card
+            isHoverable
+            className="flex-grow cursor-pointer opacity-0 mobile-animation githubCard"
+          >
+            <Link
+              to={github}
+              rel="noopener noreferrer"
+              target="_blank"
+              className="h-full flex justify-center items-center"
+            >
+              <CardBody className="flex flex-col justify-center items-center gap-2">
+                <GithubSVG />
+                <h1 className="text-3xl font-bold">Github Profile</h1>
+                <p className="text-xl text-gray-400 text-center">
+                  Find more of my repositories
+                </p>
+              </CardBody>
+            </Link>
+          </Card>
+        </div>
+
+        {/* Columna derecha: Imagen */}
+        <motion.div
+          className="overflow-hidden rounded-xl h-full"
+          initial={{ padding: "0px" }}
+          whileHover={{
+            padding: "50px",
+            backgroundColor: "#050505",
+          }}
+          transition={{
+            type: "spring",
+            stiffness: 200,
+            damping: 20,
+          }}
+        >
+          <img
+            src="iceberg_edited.png"
+            alt="contact image"
+            className="w-full h-full object-cover rounded-xl"
+            loading="lazy"
+          />
+        </motion.div>
+      </div>
+    </>
+  );
+}
+
+export default ContactMeSection;

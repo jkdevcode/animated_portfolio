@@ -1,5 +1,6 @@
 import { Link } from "react-router-dom";
 import { Navbar, NavbarContent, NavbarItem } from "@nextui-org/navbar";
+import ThemeToggle from "./ThemeToggle"; 
 import { useLocation } from "react-router-dom";
 
 interface routeProps {
@@ -75,6 +76,7 @@ function NavbarSection() {
             </NavbarItem>
           ))}
         </NavbarContent>
+        <ThemeToggle />
       </Navbar>
     </>
   );

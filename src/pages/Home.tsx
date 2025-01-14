@@ -23,7 +23,7 @@ function Home() {
 
   return (
     <>
-      <main className="dark text-foreground bg-background min-h-screen px-6 sm:px-10 md:px-16 lg:px-40 xl:px-60">
+      <main className="text-foreground bg-background min-h-screen px-6 sm:px-10 md:px-16 lg:px-40 xl:px-60">
         {/* Navbar */}
         <NavbarSection />
         <div className="pb-12 max-w-6xl m-auto overflow-hidden 2xl:overflow-visible">

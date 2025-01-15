@@ -15,6 +15,7 @@ function ContactMeSection() {
           <Card className="flex-grow opacity-0 mobile-animation emailCard">
             <CardBody className="flex flex-row justify-center items-center gap-2">
               <Button
+                className="dark:bg-[#303036] bg-[#F4F4F5]"
                 onClick={() =>
                   (location.href = `mailto:${email}?subject=Mail from your Portfolio`)
                 }
@@ -56,7 +57,9 @@ function ContactMeSection() {
             >
               <CardBody className="flex flex-col justify-center items-center gap-2">
                 <GithubSVG />
-                <h1 className="text-3xl font-bold">Github Profile</h1>
+                <h1 className="text-3xl dark:text-white text-gray-700 font-bold">
+                  Github Profile
+                </h1>
                 <p className="text-xl text-gray-400 text-center">
                   Find more of my repositories
                 </p>
@@ -67,11 +70,11 @@ function ContactMeSection() {
 
         {/* Columna derecha: Imagen */}
         <motion.div
-          className="overflow-hidden rounded-xl h-full"
+          className="overflow-hidden bg-[#F3F5F6] dark:bg-[#050505] rounded-xl h-full"
           initial={{ padding: "0px" }}
           whileHover={{
             padding: "50px",
-            backgroundColor: "#050505",
+            // backgroundColor: "#050505",
           }}
           transition={{
             type: "spring",

@@ -20,7 +20,7 @@ function Contact() {
 
   return (
     <>
-      <main className=" dark text-foreground bg-background min-h-screen px-3 sm:px-3 xl:px-28">
+      <main className="text-foreground bg-background min-h-screen px-3 sm:px-3 xl:px-28">
         <NavbarSection />
         <ContactMeSection />
         

@@ -50,7 +50,7 @@ const ThemeToggle = () => {
   };
 
   return (
-    <div className="relative ml-auto lg:px-20">
+    <div className="relative ml-auto sm:px-2">
       <button
         onClick={() => setMenuOpen(!menuOpen)}
         className="flex items-center justify-center w-10 h-10 bg-gray-200 dark:bg-gray-800 rounded-full"

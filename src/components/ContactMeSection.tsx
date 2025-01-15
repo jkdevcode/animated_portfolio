@@ -9,7 +9,7 @@ function ContactMeSection() {
   const { email, linkedIn, github } = ContactMeMock;
   return (
     <>
-      <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 max-w-4xl mx-auto items-center">
+      <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 max-w-4xl mx-auto items-center pb-4 md:pb-8 lg:pb-14 xl:pb-28">
         {/* Columna izquierda: Cards */}
         <div className="flex flex-col gap-8 h-full">
           <Card className="flex-grow opacity-0 mobile-animation emailCard">

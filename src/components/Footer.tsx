@@ -1,5 +1,3 @@
-import React from "react";
-
 function Footer() {
   const currentYear = new Date().getFullYear(); // Obtiene el año actual
 

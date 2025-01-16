@@ -70,7 +70,7 @@ function ContactMeSection() {
 
         {/* Columna derecha: Imagen */}
         <motion.div
-          className="overflow-hidden bg-[#F3F5F6] dark:bg-[#050505] rounded-xl h-full"
+          className="overflow-hidden bg-[#F3F5F6] dark:bg-[#050505] rounded-xl h-full horizontalImage mobile-animation"
           initial={{ padding: "0px" }}
           whileHover={{
             padding: "50px",

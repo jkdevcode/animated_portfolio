@@ -1,5 +1,20 @@
 import { inView, animate } from "motion";
 
+const horizontalImageAnimation = () => {
+  const horizontalImage = document.querySelectorAll(".horizontalImage");
+
+  inView(horizontalImage, () => {
+    animate(
+      horizontalImage,
+      {
+        opacity: [0, 0.5, 1],
+        transform: ["scale(0.8) translateX(100%)", "scale(1) translateX(0%)"],
+      },
+      { duration: 0.8, delay: 0.2 }
+    );
+  });
+};
+
 const emailAnimation = () => {
   const emailCard = document.querySelectorAll(".emailCard");
 
@@ -52,6 +67,7 @@ const mobileAnimation = () => {
 };
 
 export default {
+  horizontalImageAnimation,
   emailAnimation,
   githubAnimation,
   linkedInAnimation,

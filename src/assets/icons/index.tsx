@@ -1,6 +1,6 @@
-export * from "./MagentaKitchenSVG";
-export * from "./ShopApiSVG";
-export * from "./ShadcnLandingSVG";
+export * from "./ToDoListSVG";
+export * from "./TasksApiSVG";
+export * from "./PagesSVG";
 
 type IconType = { color: string; size: number };
 

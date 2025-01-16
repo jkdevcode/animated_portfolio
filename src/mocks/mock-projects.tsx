@@ -3,11 +3,11 @@ import {
   CSSSVG,
   ExpressSVG,
   JavascriptSVG,
-  MagentaKitchenSVG,
+  ToDoListSVG,
   MysqlSVG,
   ReactSVG,
   ShadcnLandingSVG,
-  ShopApiSVG,
+  TasksApiSVG,
   SwaggerSVG,
   TailwindSVG,
   TypescriptSVG,
@@ -22,7 +22,7 @@ import { ProjectModel } from "../models/ProjectsModels";
 
 export const ProjectList: ProjectModel[] = [
   {
-    icon: <MagentaKitchenSVG />,
+    icon: <ShadcnLandingSVG />,
     title: "Mi sitio web",
     subtitle: ". . .",
     technologies: [
@@ -40,7 +40,7 @@ export const ProjectList: ProjectModel[] = [
       },
     ],
     description:
-      "Proyecto que muestra mis habilidades en diseño y desarrollo web, destacando conceptos como tipografía, diseño en grid, formularios interactivos y un carrito de compras funcional.",
+      "Project that showcases my web design and development skills, highlighting concepts such as typography, grid layout, interactive forms and a functional shopping cart.",
     imgUrl: "videos/mi-sitio-web.png",
     videoUrl: "videos/mi-sitio-web.mp4",
     githubUrl: "https://github.com/josedvargas31/my-sitio-web/",
@@ -85,14 +85,14 @@ export const ProjectList: ProjectModel[] = [
       },
     ],
     description:
-      "Proyecto que facilita la adopción de mascotas, permitiendo a los usuarios adoptar y a los administradores gestionar registros y adopciones. Incluye notificaciones y gráficos sobre el estado de las mascotas.",
+      "Project that facilitates pet adoption, allowing users to adopt and administrators to manage records and adoptions. Includes notifications and graphics on the status of pets.",
     imgUrl: "videos/adopt-pets.png",
     videoUrl: "videos/loco.mp4",
     githubUrl: "https://github.com/josedvargas31/PurrfectMatch_full_app",
     websiteUrl: "NONE",
   },
   {
-    icon: <ShadcnLandingSVG />,
+    icon: <ToDoListSVG />,
     title: "To Do List",
     subtitle: ". . .",
     technologies: [
@@ -110,14 +110,14 @@ export const ProjectList: ProjectModel[] = [
       },
     ],
     description:
-      "Proyecto de tareas personalizable. La aplicación permite agregar, eliminar y visualizar tareas de manera sencilla. Además, cuenta con un diseño moderno y responsive que mejora la experiencia del usuario en cualquier dispositivo.",
+      "Customizable Task Project. The app allows you to easily add, delete, and view tasks. It also features a modern, responsive design that improves the user experience on any device.",
     imgUrl: "videos/to-do-list.png",
     videoUrl: "videos/to-do-list.mp4",
     githubUrl: "https://github.com/josedvargas31/pending_tasks_react_ts",
     websiteUrl: "https://josedvargas31.github.io/pending_tasks_react_ts",
   },
   {
-    icon: <ShopApiSVG />,
+    icon: <TasksApiSVG />,
     title: "Task API",
     subtitle: "Tasks back-end",
     technologies: [
@@ -143,7 +143,7 @@ export const ProjectList: ProjectModel[] = [
       },
     ],
     description:
-      "Proyecto de gestión de tareas en NestJS con Prisma, que permite operaciones CRUD de manera intuitiva. Incluye una API RESTful documentada con Swagger para facilitar la integración con otros sistemas.",
+      "Task management project in NestJS with Prisma, allowing for intuitive CRUD operations. Includes a RESTful API documented with Swagger for easy integration with other systems.",
     imgUrl: "videos/nestjs-tasks.png",
     videoUrl: "",
     githubUrl: "https://github.com/josedvargas31/nestjs-tasks-crud",

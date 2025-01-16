@@ -16,6 +16,7 @@ function Contact() {
     contactAnimation.emailAnimation();
     contactAnimation.githubAnimation();
     contactAnimation.linkedInAnimation();
+    contactAnimation.horizontalImageAnimation();
   });
 
   return (

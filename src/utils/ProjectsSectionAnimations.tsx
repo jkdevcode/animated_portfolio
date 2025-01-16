@@ -21,7 +21,7 @@ const videoAnimation = () => {
         opacity: [0, 0.2, 0.8, 1],
         transform: ["translateY(100px)", "translateY(-10px)", "translateY(0)"],
       },
-      { duration: 1, easing: "easeOutBounce" }
+      { duration: 1, delay: 0.4 }
     );
   });
 };

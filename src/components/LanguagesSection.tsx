@@ -39,7 +39,7 @@ function LanguagesSection() {
   return (
     <div className="pt-16">
       <h2 className="md:text-3xl text-2xl font-bold dark:text-stone-100 text-slate-800 pb-8">
-        Lenguajes
+      Languages
       </h2>
 
       <motion.div

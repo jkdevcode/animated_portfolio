@@ -138,6 +138,10 @@ export const ProjectList: ProjectModel[] = [
         icon: <PrismaSVG color="#D2D2D2" size={16} />,
       },
       {
+        name: "MySQL",
+        icon: <MysqlSVG color="" size={30} />,
+      },
+      {
         name: "Swagger",
         icon: <SwaggerSVG color="#85EA2D" size={16} />,
       },

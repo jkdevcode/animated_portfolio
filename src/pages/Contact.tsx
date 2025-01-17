@@ -1,4 +1,4 @@
-import { useEffect } from "react";
+import { useEffect, useState } from "react";
 import NavbarSection from "../components/Navbar";
 import Footer from "../components/Footer";
 import ContactMeSection from "../components/ContactMeSection";
@@ -8,16 +8,23 @@ import contactAnimation from "../utils/ContactSectionAnimations";
 import MulticursorAnimation from "../utils/MulticursorAnimation";
 
 function Contact() {
-  const mq = window.matchMedia("(min-width: 1024px)");
+
+  const [isDesktop, setIsDesktop] = useState(window.innerWidth >= 1024);
 
   useEffect(() => {
-    if (!mq.matches) return contactAnimation.mobileAnimation();
+    const mq = window.matchMedia("(min-width: 1024px)");
+    setIsDesktop(mq.matches);
+
+    if (mq.matches) {
 
     contactAnimation.emailAnimation();
     contactAnimation.githubAnimation();
     contactAnimation.linkedInAnimation();
     contactAnimation.horizontalImageAnimation();
-  });
+    } else {
+      contactAnimation.mobileAnimation();
+        }
+  }, []);
 
   return (
     <>
@@ -25,9 +32,12 @@ function Contact() {
         <NavbarSection />
         <ContactMeSection />
         
-        <div className="fixed inset-0 pointer-events-none z-50">
-          <MulticursorAnimation />
-        </div>
+        {/* Multicursor Animation */}
+        {isDesktop && (
+          <div className="fixed inset-0 pointer-events-none z-50">
+            <MulticursorAnimation />
+          </div>
+        )}
         <Footer />
       </main>
     </>

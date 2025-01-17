@@ -1,4 +1,4 @@
-import { useEffect } from "react";
+import { useEffect, useState } from "react";
 // components
 import NavbarSection from "../components/Navbar";
 import ProfileSection from "../components/ProfileSection";
@@ -10,8 +10,12 @@ import HomeAnimations from "../utils/HomeSectionAnimations";
 import MulticursorAnimation from "../utils/MulticursorAnimation";
 
 function Home() {
+
+  const [isDesktop, setIsDesktop] = useState(window.innerWidth >= 1024);
+
   useEffect(() => {
     const mq = window.matchMedia("(min-width: 1024px)");
+    setIsDesktop(mq.matches);
 
     if (mq.matches) {
       HomeAnimations.horizontalImageAnimation();
@@ -37,9 +41,12 @@ function Home() {
         {/* Footer */}
         <Footer />
         
-        <div className="fixed inset-0 pointer-events-none z-50">
-          <MulticursorAnimation />
-        </div>
+       {/* Multicursor Animation */}
+       {isDesktop && (
+          <div className="fixed inset-0 pointer-events-none z-50">
+            <MulticursorAnimation />
+          </div>
+        )}
       </main>
     </>
   );

@@ -1,13 +1,9 @@
-import { useEffect } from "react";
 import { Link } from "react-router-dom";
 
 import { Card, CardBody } from "@nextui-org/card";
 import { Chip } from "@nextui-org/chip";
-
 import { ProjectModel, TechnologyType } from "../models/ProjectsModels";
-// import { GithubSVG, LinkSVG } from "./icons";
 import { GithubSVG, LinkSVG } from "../assets/icons";
-import ProjectsSectionAnimations from "../utils/ProjectsSectionAnimations";
 import { motion } from "framer-motion";
 
 function ProjectsSection(project: ProjectModel) {
@@ -21,17 +17,6 @@ function ProjectsSection(project: ProjectModel) {
     githubUrl,
     websiteUrl,
   } = project;
-
-  useEffect(() => {
-    const mq = window.matchMedia("(min-width: 1024px)");
-    if (!mq.matches) return ProjectsSectionAnimations.mobileAnimation();
-
-    ProjectsSectionAnimations.titleAnimation();
-    ProjectsSectionAnimations.videoAnimation();
-    ProjectsSectionAnimations.descriptionAnimation();
-    ProjectsSectionAnimations.websiteUrlAnimation();
-    ProjectsSectionAnimations.githubUrlAnimation();
-  }, []);
 
   return (
     <>
@@ -142,20 +127,3 @@ function ProjectsSection(project: ProjectModel) {
 }
 export default ProjectsSection;
 
-{
-  /* <div className="col-span-full lg:row-start-1 lg:row-end-4 lg:col-start-1 lg:col-end-3 opacity-0 videoSection mobile-animation ">
-          <video
-            className="rounded-xl"
-            style={{
-              width: "100%",
-              height: "95%",
-              objectFit: "cover",
-            }}
-            autoPlay
-            loop
-            playsInline
-            poster={imgUrl}
-            src={videoUrl}
-          ></video>
-        </div> */
-}

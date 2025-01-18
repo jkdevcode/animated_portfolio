@@ -82,7 +82,7 @@ function ProjectsSection(project: ProjectModel) {
           isHoverable
           className={`${
             websiteUrl === "NONE" && "hidden"
-          } col-span-2 lg:row-start-3 lg:row-end-4 lg:max-h-24 lg:col-start-3 lg:col-end-4 opacity-0 githubUrlCard mobile-animation`}
+          } col-span-2 lg:row-start-3 lg:row-end-4 md:h-28 lg:max-h-24 lg:col-start-3 lg:col-end-4 opacity-0 githubUrlCard mobile-animation`}
         >
           <Link
             to={websiteUrl}
@@ -108,7 +108,7 @@ function ProjectsSection(project: ProjectModel) {
             websiteUrl === "NONE"
               ? "lg:col-start-3 col-span-4"
               : "lg:col-start-4 col-span-2"
-          }  lg:row-start-3 lg:row-end-4 lg:max-h-24 lg:col-end-5 opacity-0 websiteUrlCard mobile-animation`}
+          }  lg:row-start-3 lg:row-end-4 md:h-28 lg:max-h-24 lg:col-end-5 opacity-0 websiteUrlCard mobile-animation`}
         >
           <Link
             to={githubUrl}

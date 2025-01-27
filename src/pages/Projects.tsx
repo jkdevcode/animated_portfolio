@@ -27,7 +27,7 @@ function Projects() {
 
   return (
     <>
-      <main className="text-foreground bg-background min-h-screen px-3 sm:px-10 xl:px-28">
+          <main className="text-foreground bg-background min-h-screen px-3 sm:px-10 2xl:px-24">
         <NavbarSection />
         <div className="flex flex-col gap-20 pt-5">
           {ProjectList.map((project: ProjectModel) => (

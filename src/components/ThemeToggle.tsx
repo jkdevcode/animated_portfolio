@@ -57,6 +57,11 @@ const ThemeToggle = () => {
       <button
         onClick={() => setMenuOpen(!menuOpen)}
         className="flex items-center justify-center w-10 h-10 bg-gray-200 dark:bg-gray-800 rounded-full"
+        aria-label={
+          theme === "light" ? "Cambiar a tema claro" : 
+          theme === "dark" ? "Cambiar a tema oscuro" : 
+          "Cambiar a tema del sistema"
+        }
       >
         {theme === "light" && <FiSun className="text-yellow-500" />}
         {theme === "dark" && <FiMoon className="text-blue-400" />}

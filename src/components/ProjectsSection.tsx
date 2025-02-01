@@ -94,6 +94,7 @@ function ProjectsSection(project: ProjectModel) {
             rel="noopener noreferrer"
             target="_blank"
             className="min-h-full flex justify-center items-center"
+            aria-label={websiteUrl ? "Visit website" : "Website under construction"} // Etiqueta aquí
           >
             <CardBody className="justify-center items-center">
               {!websiteUrl ? (

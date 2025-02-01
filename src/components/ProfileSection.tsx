@@ -48,7 +48,7 @@ function ProfileSection() {
           {/* Image horizontal */}
           <div className="lg:h-[350px] rounded-xl relative overflow-hidden opacity-0 mobile-animation horizontalImage">
             <img
-              src="profile_2227x1286.jpg"
+              src="profile_2227x1286.webp"
               alt="profile image"
               className="w-full h-full object-cover rounded-xl"
               loading="lazy"

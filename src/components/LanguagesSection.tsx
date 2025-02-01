@@ -39,16 +39,16 @@ function LanguagesSection() {
   return (
     <div className="pt-16">
       <h2 className="md:text-3xl text-2xl font-bold dark:text-stone-100 text-slate-800 pb-8">
-      Languages
+        Languages
       </h2>
 
       <motion.div
-		className="overflow-hidden rounded-lg shadow-lg dark:bg-slate-800 bg-zinc-200/50 py-4 px-10"
-		initial="hidden"
-		whileInView="visible"
-		viewport={{ once: true }}  // Para animar solo una vez cuando está en vista
-		transition={{ staggerChildren: 0.15 }} // Retraso entre palabras
-	  >
+        className="overflow-hidden rounded-lg shadow-lg dark:bg-slate-800 bg-zinc-200/50 py-4 px-10"
+        initial="hidden"
+        whileInView="visible"
+        viewport={{ once: true }} // Para animar solo una vez cuando está en vista
+        transition={{ staggerChildren: 0.15 }} // Retraso entre palabras
+      >
         <div className="overflow-x-auto">
           <div className="whitespace-nowrap">
             <motion.span

@@ -4,7 +4,7 @@ import React from "react";
 export type TechnologyType = {
   name: string;
   icon: React.ReactElement; // Usar React.ReactElement para ser más preciso
-}
+};
 
 // Definimos el tipo del modelo del proyecto
 export interface ProjectModel {

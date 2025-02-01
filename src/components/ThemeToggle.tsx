@@ -4,11 +4,13 @@ import { FiSun, FiMoon, FiMonitor } from "react-icons/fi";
 const THEMES = ["Light", "Dark", "System"]; // Opciones de tema
 
 const ThemeToggle = () => {
-  const [theme, setTheme] = useState<'light' | 'dark' | 'system'>(() => {
+  const [theme, setTheme] = useState<"light" | "dark" | "system">(() => {
     if (localStorage.getItem("theme")) {
-      return localStorage.getItem("theme") as 'light' | 'dark' | 'system';
+      return localStorage.getItem("theme") as "light" | "dark" | "system";
     }
-    return window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
+    return window.matchMedia("(prefers-color-scheme: dark)").matches
+      ? "dark"
+      : "light";
   });
 
   const [menuOpen, setMenuOpen] = useState(false);
@@ -16,11 +18,12 @@ const ThemeToggle = () => {
   useEffect(() => {
     const htmlElement = document.querySelector("html");
 
-    const applyTheme = (themePreference: 'light' | 'dark' | 'system') => {
+    const applyTheme = (themePreference: "light" | "dark" | "system") => {
       if (htmlElement) {
         const isDark =
           themePreference === "dark" ||
-          (themePreference === "system" && window.matchMedia("(prefers-color-scheme: dark)").matches);
+          (themePreference === "system" &&
+            window.matchMedia("(prefers-color-scheme: dark)").matches);
         htmlElement.classList.toggle("dark", isDark);
       }
       localStorage.setItem("theme", themePreference);
@@ -44,7 +47,7 @@ const ThemeToggle = () => {
     }
   }, [theme]);
 
-  const handleChangeTheme = (selectedTheme: 'light' | 'dark' | 'system') => {
+  const handleChangeTheme = (selectedTheme: "light" | "dark" | "system") => {
     setTheme(selectedTheme);
     setMenuOpen(false);
   };
@@ -57,7 +60,9 @@ const ThemeToggle = () => {
       >
         {theme === "light" && <FiSun className="text-yellow-500" />}
         {theme === "dark" && <FiMoon className="text-blue-400" />}
-        {theme === "system" && <FiMonitor className="text-gray-500 dark:text-white" />}
+        {theme === "system" && (
+          <FiMonitor className="text-gray-500 dark:text-white" />
+        )}
       </button>
       {/* Menú Modal */}
       {menuOpen && (
@@ -66,9 +71,15 @@ const ThemeToggle = () => {
             {THEMES.map((option) => (
               <li
                 key={option}
-                onClick={() => handleChangeTheme(option.toLowerCase() as 'light' | 'dark' | 'system')}
+                onClick={() =>
+                  handleChangeTheme(
+                    option.toLowerCase() as "light" | "dark" | "system"
+                  )
+                }
                 className={`px-4 py-2 hover:bg-gray-300  dark:hover:bg-zinc-700 cursor-pointer ${
-                  theme === option.toLowerCase() ? "font-semibold text-black/50 dark:text-cyan-500" : ""
+                  theme === option.toLowerCase()
+                    ? "font-semibold text-black/50 dark:text-cyan-500"
+                    : ""
                 }`}
               >
                 {option}

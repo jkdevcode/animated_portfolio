@@ -2,7 +2,10 @@ import React, { useEffect, useState, useRef } from "react";
 import { motion } from "framer-motion";
 
 const CursorAnimation: React.FC = () => {
-  const [mousePosition, setMousePosition] = useState<{ x: number; y: number } | null>(null);
+  const [mousePosition, setMousePosition] = useState<{
+    x: number;
+    y: number;
+  } | null>(null);
   const [isCursorStatic, setIsCursorStatic] = useState(false);
   const containerRef = useRef<HTMLDivElement>(null);
 
@@ -88,8 +91,12 @@ const CursorAnimation: React.FC = () => {
               animate={
                 isCursorStatic
                   ? {
-                      x: mousePosition.x + Math.cos((index / 6) * Math.PI * 2) * 40,
-                      y: mousePosition.y + Math.sin((index / 6) * Math.PI * 2) * 40,
+                      x:
+                        mousePosition.x +
+                        Math.cos((index / 6) * Math.PI * 2) * 40,
+                      y:
+                        mousePosition.y +
+                        Math.sin((index / 6) * Math.PI * 2) * 40,
                     }
                   : {
                       x: mousePosition.x + randomOffsets[index].offsetX,

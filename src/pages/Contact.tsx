@@ -8,7 +8,6 @@ import contactAnimation from "../utils/ContactSectionAnimations";
 import MulticursorAnimation from "../utils/MulticursorAnimation";
 
 function Contact() {
-
   const [isDesktop, setIsDesktop] = useState(window.innerWidth >= 1024);
 
   useEffect(() => {
@@ -16,14 +15,13 @@ function Contact() {
     setIsDesktop(mq.matches);
 
     if (mq.matches) {
-
-    contactAnimation.emailAnimation();
-    contactAnimation.githubAnimation();
-    contactAnimation.linkedInAnimation();
-    contactAnimation.horizontalImageAnimation();
+      contactAnimation.emailAnimation();
+      contactAnimation.githubAnimation();
+      contactAnimation.linkedInAnimation();
+      contactAnimation.horizontalImageAnimation();
     } else {
       contactAnimation.mobileAnimation();
-        }
+    }
   }, []);
 
   return (
@@ -31,7 +29,7 @@ function Contact() {
       <main className="text-foreground bg-background min-h-screen px-3 sm:px-10 md:px-16 xl:px-28">
         <NavbarSection />
         <ContactMeSection />
-        
+
         {/* Multicursor Animation */}
         {isDesktop && (
           <div className="fixed inset-0 pointer-events-none z-50">

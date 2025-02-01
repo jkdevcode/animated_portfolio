@@ -10,7 +10,6 @@ import MulticursorAnimation from "../utils/MulticursorAnimation";
 import ProjectsSectionAnimations from "../utils/ProjectsSectionAnimations";
 
 function Projects() {
-
   const [isDesktop, setIsDesktop] = useState(window.innerWidth >= 1024);
 
   useEffect(() => {
@@ -27,7 +26,7 @@ function Projects() {
 
   return (
     <>
-          <main className="text-foreground bg-background min-h-screen px-3 sm:px-10 2xl:px-24">
+      <main className="text-foreground bg-background min-h-screen px-3 sm:px-10 2xl:px-24">
         <NavbarSection />
         <div className="flex flex-col gap-20 pt-5">
           {ProjectList.map((project: ProjectModel) => (
@@ -38,8 +37,8 @@ function Projects() {
           ))}
         </div>
         <Footer />
-          {/* Multicursor Animation */}
-          {isDesktop && (
+        {/* Multicursor Animation */}
+        {isDesktop && (
           <div className="fixed inset-0 pointer-events-none z-50">
             <MulticursorAnimation />
           </div>

@@ -1,4 +1,5 @@
 import { useEffect, useState } from "react";
+import Seo from "../components/Helmet";
 // components
 import NavbarSection from "../components/Navbar";
 import ProfileSection from "../components/ProfileSection";
@@ -10,7 +11,6 @@ import HomeAnimations from "../utils/HomeSectionAnimations";
 import MulticursorAnimation from "../utils/MulticursorAnimation";
 
 function Home() {
-
   const [isDesktop, setIsDesktop] = useState(window.innerWidth >= 1024);
 
   useEffect(() => {
@@ -27,6 +27,7 @@ function Home() {
 
   return (
     <>
+      <Seo title="Home - Dario Zamora" description="Hi, I'm Dario and you've found my cozy place on the Internet. Here you can find information about my Internet activity and much more." />
       <main className="text-foreground bg-background min-h-screen px-6 sm:px-10 md:px-16 lg:px-40 xl:px-60">
         {/* Navbar */}
         <NavbarSection />
@@ -40,9 +41,9 @@ function Home() {
 
         {/* Footer */}
         <Footer />
-        
-       {/* Multicursor Animation */}
-       {isDesktop && (
+
+        {/* Multicursor Animation */}
+        {isDesktop && (
           <div className="fixed inset-0 pointer-events-none z-50">
             <MulticursorAnimation />
           </div>

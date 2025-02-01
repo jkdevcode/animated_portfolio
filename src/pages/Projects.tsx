@@ -5,6 +5,7 @@ import NavbarSection from "../components/Navbar";
 import ProjectsSection from "../components/ProjectsSection";
 import { ProjectList } from "../mocks/mock-projects";
 import { ProjectModel } from "../models/ProjectsModels";
+import Seo from "../components/Helmet";
 // animations
 import MulticursorAnimation from "../utils/MulticursorAnimation";
 import ProjectsSectionAnimations from "../utils/ProjectsSectionAnimations";
@@ -26,6 +27,7 @@ function Projects() {
 
   return (
     <>
+     <Seo title="Projects - Dario Zamora" description="Check out my portfolio of projects. From intuitive interface design to robust web application development, here you'll find examples of my work and skills." />
       <main className="text-foreground bg-background min-h-screen px-3 sm:px-10 2xl:px-24">
         <NavbarSection />
         <div className="flex flex-col gap-20 pt-5">

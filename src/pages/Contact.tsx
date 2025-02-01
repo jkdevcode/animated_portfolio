@@ -2,6 +2,7 @@ import { useEffect, useState } from "react";
 import NavbarSection from "../components/Navbar";
 import Footer from "../components/Footer";
 import ContactMeSection from "../components/ContactMeSection";
+import Seo from "../components/Helmet";
 
 // animations
 import contactAnimation from "../utils/ContactSectionAnimations";
@@ -26,6 +27,7 @@ function Contact() {
 
   return (
     <>
+     <Seo title="Contact - Dario Zamora" description="Interested in collaborating or have any questions? Contact me! I'm open to new opportunities and exciting projects." />
       <main className="text-foreground bg-background min-h-screen px-3 sm:px-10 md:px-16 xl:px-28">
         <NavbarSection />
         <ContactMeSection />

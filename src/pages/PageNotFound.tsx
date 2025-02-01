@@ -1,6 +1,9 @@
+import Seo from "../components/Helmet";
+
 function PageNotFound() {
   return (
     <>
+     <Seo title="Not Found" description="Page not found. It looks like the URL you entered does not exist. You can return to the main page to continue browsing." />
       <main className="w-full h-screen flex flex-col  items-center justify-center">
         <svg
           className="w-1/2 md:1/3 lg:w-1/4 text-blue-600"

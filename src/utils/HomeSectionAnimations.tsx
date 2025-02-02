@@ -10,7 +10,7 @@ const horizontalImageAnimation = () => {
         opacity: [0, 0.5, 1],
         transform: ["scale(0.8) translateX(100%)", "scale(1) translateX(0%)"],
       },
-      { duration: 0.8, delay: 0.2 }
+      { duration: 0.6, delay: 0.2 }
     );
   });
 };
@@ -29,7 +29,7 @@ const aboutMeAnimation = () => {
           "translateX(0%)",
         ],
       },
-      { duration: 1.2, delay: 0.4 }
+      { duration: 0.8, delay: 0.4 }
     );
   });
 };

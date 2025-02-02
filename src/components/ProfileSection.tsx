@@ -34,9 +34,9 @@ function ProfileSection() {
             </div>
 
             <FadeIn duration={2} delay={0.4}>
-              <h3 className="text-zinc-400 md:text-xl dark:hover:text-slate-300 hover:text-slate-700 pb-2  font-semibold">
+              <h2 className="text-zinc-400 md:text-xl dark:hover:text-slate-300 hover:text-slate-700 pb-2  font-semibold">
                 {title}
-              </h3>
+              </h2>
             </FadeIn>
             <FadeIn duration={2} delay={0.6}>
               <p className="text-zinc-400 md:text-sm dark:hover:text-slate-300 hover:text-slate-700  font-semibold">
@@ -48,7 +48,7 @@ function ProfileSection() {
           {/* Image horizontal */}
           <div className="lg:h-[350px] rounded-xl relative overflow-hidden opacity-0 mobile-animation horizontalImage">
             <img
-              src="profile_2227x1286.webp"
+              src="profile_1000x577.webp"
               alt="profile image"
               className="w-full h-full object-cover rounded-xl"
               loading="lazy"

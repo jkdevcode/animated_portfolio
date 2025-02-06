@@ -1,4 +1,4 @@
-import FadeIn from "../utils/FadeIn";
+import SplitText from "../utils/SplitText";
 import { Avatar } from "@nextui-org/react";
 import { ProfileMock } from "../mocks/mock-profile";
 
@@ -6,6 +6,10 @@ import { ProfileMock } from "../mocks/mock-profile";
 const { profileName, title, interests, img, imgHover } = ProfileMock;
 
 function ProfileSection() {
+  const handleAnimationComplete = () => {
+    console.log("All letters have animated!");
+  };
+
   return (
     <>
       <div className="p-4 pb-12 max-w-6xl m-auto overflow-hidden 2xl:overflow-visible">
@@ -13,11 +17,10 @@ function ProfileSection() {
           {/* profile */}
           <div className="flex flex-col justify-center">
             <div className="flex items-center justify-start group">
-              <FadeIn duration={2} delay={0.2}>
-                <h1 className="text-transparent bg-clip-text bg-gradient-to-r from-stone-800 via-stone-500 to-stone-800 dark:from-stone-100 dark:via-stone-100 dark:to-stone-100 text-3xl sm:text-4xl md:text-7xl lg:text-4xl xl:text-5xl font-bold py-8 cursor-pointer group-hover:from-indigo-400 group-hover:via-teal-400 group-hover:to-red-500 dark:group-hover:from-indigo-300 dark:group-hover:via-teal-300 dark:group-hover:to-red-400">
-                  {profileName}
-                </h1>
-              </FadeIn>
+              
+              <h1 className="text-transparent bg-clip-text bg-gradient-to-r from-stone-800 via-stone-500 to-stone-800 dark:from-stone-100 dark:via-stone-100 dark:to-stone-100 text-3xl sm:text-4xl md:text-7xl lg:text-4xl xl:text-5xl font-bold py-8 cursor-pointer group-hover:from-indigo-400 group-hover:via-teal-400 group-hover:to-red-500 dark:group-hover:from-indigo-300 dark:group-hover:via-teal-300 dark:group-hover:to-red-400">
+                {profileName}
+              </h1>
 
               <div className="relative pb-10">
                 <Avatar
@@ -33,16 +36,21 @@ function ProfileSection() {
               </div>
             </div>
 
-            <FadeIn duration={2} delay={0.4}>
-              <h2 className="text-zinc-400 md:text-xl dark:hover:text-slate-300 hover:text-slate-700 pb-2  font-semibold">
-                {title}
-              </h2>
-            </FadeIn>
-            <FadeIn duration={2} delay={0.6}>
-              <p className="text-zinc-400 md:text-sm dark:hover:text-slate-300 hover:text-slate-700  font-semibold">
-                {interests}
-              </p>
-            </FadeIn>
+            <SplitText
+              text={title}
+              className="text-zinc-400 md:text-xl dark:hover:text-slate-300 hover:text-slate-700 pb-2  font-semibold"
+              delay={100}
+              animationFrom={{ opacity: 0, transform: "translate3d(0,50px,0)" }}
+              animationTo={{ opacity: 1, transform: "translate3d(0,0,0)" }}
+              // easing="easeOutCubic"
+              threshold={0.2}
+              rootMargin="-50px"
+              onLetterAnimationComplete={handleAnimationComplete}
+            />
+
+            <p className="text-zinc-400 md:text-sm dark:hover:text-slate-300 hover:text-slate-700  font-semibold">
+              {interests}
+            </p>
           </div>
 
           {/* Image horizontal */}

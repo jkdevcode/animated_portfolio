@@ -8,7 +8,7 @@ import LanguagesSection from "../components/LanguagesSection";
 import Footer from "../components/Footer";
 // animations
 import HomeAnimations from "../utils/HomeSectionAnimations";
-import SplashCursor from "../utils/SplashCursor";
+import MulticursorAnimation from "../utils/MulticursorAnimation";
 
 function Home() {
   const [isDesktop, setIsDesktop] = useState(window.innerWidth >= 1024);
@@ -45,7 +45,7 @@ function Home() {
         {/* Multicursor Animation */}
         {isDesktop && (
           <div className="fixed inset-0 pointer-events-none z-50">
-            <SplashCursor />
+            <MulticursorAnimation />
           </div>
         )}
       </main>

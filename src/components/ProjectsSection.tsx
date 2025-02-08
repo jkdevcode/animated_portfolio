@@ -4,6 +4,7 @@ import { Card, CardBody } from "@nextui-org/card";
 import { Chip } from "@nextui-org/chip";
 import { ProjectModel, TechnologyType } from "../models/ProjectsModels";
 import { GithubSVG, LinkSVG } from "../assets/icons";
+import SplitText from "../utils/SplitText";
 import { motion } from "framer-motion";
 
 function ProjectsSection(project: ProjectModel) {
@@ -17,6 +18,10 @@ function ProjectsSection(project: ProjectModel) {
     githubUrl,
     websiteUrl,
   } = project;
+
+  const handleAnimationComplete = () => {
+    console.log("Animation completed!");
+  };
 
   return (
     <>
@@ -67,7 +72,17 @@ function ProjectsSection(project: ProjectModel) {
               </span>
               {title}
             </div>
-            {description}
+            <SplitText
+              text={description}
+              delay={50}
+              animationFrom={{ opacity: 0, transform: "translate3d(0,50px,0)" }}
+              animationTo={{ opacity: 1, transform: "translate3d(0,0,0)" }}
+              // easing="easeOutCubic"
+              threshold={0.2}
+              rootMargin="-50px"
+              onLetterAnimationComplete={handleAnimationComplete}
+            />
+            {/* {description} */}
             <div className=" flex flex-wrap gap-2">
               {(technologies || []).map(
                 ({ name, icon }: TechnologyType, index: number) => (
@@ -94,7 +109,9 @@ function ProjectsSection(project: ProjectModel) {
             rel="noopener noreferrer"
             target="_blank"
             className="min-h-full flex justify-center items-center"
-            aria-label={websiteUrl ? "Visit website" : "Website under construction"} // Etiqueta aquí
+            aria-label={
+              websiteUrl ? "Visit website" : "Website under construction"
+            } // Etiqueta aquí
           >
             <CardBody className="justify-center items-center">
               {!websiteUrl ? (

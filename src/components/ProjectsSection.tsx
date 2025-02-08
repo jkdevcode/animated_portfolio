@@ -1,10 +1,10 @@
 import { Link } from "react-router-dom";
 
 import { Card, CardBody } from "@nextui-org/card";
-import { Chip } from "@nextui-org/chip";
-import { ProjectModel, TechnologyType } from "../models/ProjectsModels";
+// import { Chip } from "@nextui-org/chip";
+import { ProjectModel } from "../models/ProjectsModels";
 import { GithubSVG, LinkSVG } from "../assets/icons";
-import SplitText from "../utils/SplitText";
+import Dock from "../utils/Dock";
 import { motion } from "framer-motion";
 
 function ProjectsSection(project: ProjectModel) {
@@ -14,14 +14,10 @@ function ProjectsSection(project: ProjectModel) {
     icon,
     imgUrl,
     videoUrl,
-    technologies,
+    // technologies,
     githubUrl,
     websiteUrl,
   } = project;
-
-  const handleAnimationComplete = () => {
-    console.log("Animation completed!");
-  };
 
   return (
     <>
@@ -72,18 +68,9 @@ function ProjectsSection(project: ProjectModel) {
               </span>
               {title}
             </div>
-            <SplitText
-              text={description}
-              delay={25}
-              animationFrom={{ opacity: 0, transform: "translate3d(0,50px,0)" }}
-              animationTo={{ opacity: 1, transform: "translate3d(0,0,0)" }}
-              // easing="easeOutCubic"
-              threshold={0.2}
-              rootMargin="-50px"
-              onLetterAnimationComplete={handleAnimationComplete}
-            />
-            {/* {description} */}
-            <div className=" flex flex-wrap gap-2">
+
+            {description}
+            {/* <div className=" flex flex-wrap gap-2">
               {(technologies || []).map(
                 ({ name, icon }: TechnologyType, index: number) => (
                   <Chip key={`technology-item-${index}`} size="sm">
@@ -94,7 +81,13 @@ function ProjectsSection(project: ProjectModel) {
                   </Chip>
                 )
               )}
-            </div>
+            </div> */}
+            <Dock
+              collapsible={false}
+              position="bottom"
+              responsive="bottom"
+              project={project}
+            />
           </CardBody>
         </Card>
 

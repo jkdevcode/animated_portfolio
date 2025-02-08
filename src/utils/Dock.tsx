@@ -20,7 +20,7 @@ const Dock = ({
   project,
 }: DockProps) => {
   const [hoverIndex, setHoverIndex] = useState<number | null>(null);
-  const [isDockVisible, setDockVisible] = useState(!collapsible);
+  const [isDockVisible] = useState(!collapsible);
   const [currentPosition, setCurrentPosition] = useState<Position>(position);
 
   const { technologies } = project; // Extraemos tecnologías del proyecto
@@ -28,7 +28,7 @@ const Dock = ({
   // Animaciones
   const [springs, api] = useSprings(
     technologies.length,
-    (index) => ({
+    () => ({
       scale: 1,
       translate: "translateX(0px) translateY(0px)",
       config: { tension: 200, friction: 15 },

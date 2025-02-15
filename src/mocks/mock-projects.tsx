@@ -43,8 +43,8 @@ export const ProjectList: ProjectModel[] = [
       "Project that showcases my web design and development skills, highlighting concepts such as typography, grid layout, interactive forms and a functional shopping cart.",
     imgUrl: "videos/mi-sitio-web.webp",
     videoUrl: "videos/mi-sitio-web.mp4",
-    githubUrl: "https://github.com/josedvargas31/my-sitio-web/",
-    websiteUrl: "https://josedvargas31.github.io/my-sitio-web/",
+    githubUrl: "https://github.com/jkdevcode/my-sitio-web/",
+    websiteUrl: "https://jkdevcode.github.io/my-sitio-web/",
   },
   {
     icon: <ShadcnLandingSVG />,
@@ -88,7 +88,7 @@ export const ProjectList: ProjectModel[] = [
       "Project that facilitates pet adoption, allowing users to adopt and administrators to manage records and adoptions. Includes notifications and graphics on the status of pets.",
     imgUrl: "videos/adopt-pets.webp",
     videoUrl: "videos/loco.mp4",
-    githubUrl: "https://github.com/josedvargas31/PurrfectMatch_full_app",
+    githubUrl: "https://github.com/jkdevcode/PurrfectMatch_full_app",
     websiteUrl: "NONE",
   },
   {
@@ -113,8 +113,8 @@ export const ProjectList: ProjectModel[] = [
       "Customizable Task Project. The app allows you to easily add, delete, and view tasks. It also features a modern, responsive design that improves the user experience on any device.",
     imgUrl: "videos/to-do-list.webp",
     videoUrl: "videos/to-do-list.mp4",
-    githubUrl: "https://github.com/josedvargas31/pending_tasks_react_ts",
-    websiteUrl: "https://josedvargas31.github.io/pending_tasks_react_ts",
+    githubUrl: "https://github.com/jkdevcode/pending_tasks_react_ts",
+    websiteUrl: "https://jkdevcode.github.io/pending_tasks_react_ts",
   },
   {
     icon: <TasksApiSVG />,
@@ -150,7 +150,7 @@ export const ProjectList: ProjectModel[] = [
       "Task management project in NestJS with Prisma, allowing for intuitive CRUD operations. Includes a RESTful API documented with Swagger for easy integration with other systems.",
     imgUrl: "videos/nestjs-tasks.webp",
     videoUrl: "",
-    githubUrl: "https://github.com/josedvargas31/nestjs-tasks-crud",
+    githubUrl: "https://github.com/jkdevcode/nestjs-tasks-crud",
     websiteUrl: "NONE",
   },
   // {
@@ -175,7 +175,7 @@ export const ProjectList: ProjectModel[] = [
   //     "Sistema web dinamico que busca optimizar la gestión de usuarios en sus aplicaciones. Su interfaz intuitiva y funcionalidades completas permiten crear, modificar y eliminar registros de manera rápida y segura.",
   //   imgUrl: "videos/laravel-users.png",
   //   videoUrl: "videos/laravel-users.mp4",
-  //   githubUrl: "https://github.com/josedvargas31/crudLaravel",
+  //   githubUrl: "https://github.com/jkdevcode/crudLaravel",
   //   websiteUrl: "NONE",
   // },
 ];

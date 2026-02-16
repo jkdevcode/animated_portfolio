@@ -2,11 +2,31 @@ import { Link } from "react-router-dom";
 import { Button } from "@nextui-org/button";
 import { Card, CardBody } from "@nextui-org/card";
 import { GithubSVG, LinkedInSVG, MailSVG } from "../assets/icons";
-import { ContactMeMock } from "../mocks/mock-contat-me";
+import { ContactMeMock } from "../mocks/mock-contact-me";
 import { motion } from "framer-motion";
 
 function ContactMeSection() {
   const { email, linkedIn, github } = ContactMeMock;
+
+  const handleEmailClick = () => {
+    const emailAddress = email?.trim();
+
+    if (!emailAddress) {
+      console.error("Email not configured");
+      return;
+    }
+
+    // Validate basic email format
+    const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+    if (!emailRegex.test(emailAddress)) {
+      console.error("Invalid email format:", emailAddress);
+      return;
+    }
+
+    const subject = encodeURIComponent("Mail from your Portfolio");
+    window.location.href = `mailto:${emailAddress}?subject=${subject}`;
+  };
+
   return (
     <>
       <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 max-w-4xl mx-auto items-center pb-4 md:pb-8 lg:pb-14 xl:pb-28">
@@ -16,9 +36,7 @@ function ContactMeSection() {
             <CardBody className="flex flex-row justify-center items-center gap-2">
               <Button
                 className="dark:bg-[#303036] bg-[#F4F4F5]"
-                onClick={() =>
-                  (location.href = `mailto:${email}?subject=Mail from your Portfolio`)
-                }
+                onClick={handleEmailClick}
                 startContent={<MailSVG />}
               >
                 {email}

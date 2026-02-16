@@ -1,7 +1,5 @@
 import { Link } from "react-router-dom";
-
 import { Card, CardBody } from "@nextui-org/card";
-// import { Chip } from "@nextui-org/chip";
 import { ProjectModel } from "../models/ProjectsModels";
 import { GithubSVG, LinkSVG } from "../assets/icons";
 import Dock from "../utils/Dock";
@@ -70,18 +68,6 @@ function ProjectsSection(project: ProjectModel) {
             </div>
 
             {description}
-            {/* <div className=" flex flex-wrap gap-2">
-              {(technologies || []).map(
-                ({ name, icon }: TechnologyType, index: number) => (
-                  <Chip key={`technology-item-${index}`} size="sm">
-                    <span className="flex items-center gap-2">
-                      {icon}
-                      {name}
-                    </span>
-                  </Chip>
-                )
-              )}
-            </div> */}
             <Dock
               collapsible={false}
               position="bottom"

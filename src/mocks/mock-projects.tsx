@@ -1,6 +1,4 @@
 import {
-  HTMLSVG,
-  CSSSVG,
   ExpressSVG,
   JavascriptSVG,
   ToDoListSVG,
@@ -11,40 +9,75 @@ import {
   SwaggerSVG,
   TailwindSVG,
   TypescriptSVG,
-  // LaravelSVG,
-  // AngularSVG,
   AxiosSVG,
   NestJsSVG,
   PrismaSVG,
   NextUISVG,
+  ViteSVG,
+  DockerSVG,
+  NginxSVG,
+  GithubActionsSVG,
+  PlaywrightSVG,
 } from "../assets/icons";
 import { ProjectModel } from "../models/ProjectsModels";
 
 export const ProjectList: ProjectModel[] = [
   {
     icon: <ShadcnLandingSVG />,
-    title: "Mi sitio web",
-    subtitle: ". . .",
+    title: "TrackMyExpenses",
+    subtitle: "Fullstack Web Application",
     technologies: [
       {
-        name: "HTML",
-        icon: <HTMLSVG color="#FF5225" size={16} />,
+        name: "React",
+        icon: <ReactSVG color="#61DAFB" size={16} />,
       },
       {
-        name: "CSS",
-        icon: <CSSSVG color="#1572B6" size={16} />,
+        name: "NestJS",
+        icon: <NestJsSVG color="#E0234E" size={16} />,
       },
       {
-        name: "JavaScript",
-        icon: <JavascriptSVG color="#F7DF1E" size={16} />,
+        name: "TypeScript",
+        icon: <TypescriptSVG color="#3178C6" size={16} />,
+      },
+      {
+        name: "MySQL",
+        icon: <MysqlSVG color="" size={30} />,
+      },
+      {
+        name: "Prisma",
+        icon: <PrismaSVG color="#D2D2D2" size={16} />,
+      },
+      {
+        name: "Vite",
+        icon: <ViteSVG color="#646CFF" size={16} />,
+      },
+      {
+        name: "Docker",
+        icon: <DockerSVG color="#2496ED" size={16} />,
+      },
+      {
+        name: "Docker Compose",
+        icon: <DockerSVG color="#2496ED" size={16} />,
+      },
+      {
+        name: "Nginx",
+        icon: <NginxSVG color="#009639" size={16} />,
+      },
+      {
+        name: "GitHub Actions",
+        icon: <GithubActionsSVG color="#2088FF" size={16} />,
+      },
+      {
+        name: "Playwright",
+        icon: <PlaywrightSVG color="#2EAD33" size={16} />,
       },
     ],
     description:
-      "Project that showcases my web design and development skills, highlighting concepts such as typography, grid layout, interactive forms and a functional shopping cart.",
-    imgUrl: "videos/mi-sitio-web.webp",
-    videoUrl: "videos/mi-sitio-web.mp4",
-    githubUrl: "https://github.com/jkdevcode/my-sitio-web/",
-    websiteUrl: "https://jkdevcode.github.io/my-sitio-web/",
+      "A full-stack expense management application built with a production-ready approach. It features a decoupled architecture, full Dockerization, automated CI/CD, JWT authentication, and report generation. Designed to simulate a real-world deployment and scalability environment.",
+    imgUrl: "videos/trackmyexpenses.webp",
+    videoUrl: "",
+    githubUrl: "https://github.com/jkdevcode/trackmyexpenses",
+    websiteUrl: "NONE",
   },
   {
     icon: <ShadcnLandingSVG />,

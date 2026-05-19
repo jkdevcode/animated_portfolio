@@ -23,7 +23,7 @@ function Projects() {
     <>
       <Seo
         title="Projects - Dario Zamora"
-        description="Check out my portfolio of projects. From intuitive interface design to robust web application development, here you'll find examples of my work and skills."
+        description="A selection of full stack and backend-focused projects built with NestJS, Express, TypeScript, MySQL, Prisma, Docker, and API-first workflows."
       />
       <main className="text-foreground bg-background min-h-screen px-3 sm:px-10 2xl:px-24">
         <NavbarSection />

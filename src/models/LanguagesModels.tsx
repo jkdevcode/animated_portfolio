@@ -1,33 +1,38 @@
 export type LanguagesModel = {
-    variable: string;
-	namevariable: string;
-	/* seccion frontend */
-	titlefrontend: string;
-    js: string;
-	onefrontendjs: string;
-	twofrontendjs: string;
-    css: string
-	onecss: string;
-	twocss: string;
-	/* seccion backend */
-	titlebackend: string;
-    onephp: string;
-	php: string;
-	onebackendjs: string;
-	twobackendjs: string;
-	/* seccion databases */
-	titledatabases: string;
-	onedatabase: string;
-	twodatabase: string;
-	/* seccion movil */
-	titlemovil: string;
-	onemovil: string;
-	/* signos */
-	equalsign: string;
-	coma: string;
-	colon: string;
-	openbrace: string;
-	closedbrace: string;
-	openbracket: string;
-	closedbracket: string;
-}
+  variable: string;
+  namevariable: string;
+  backend: {
+    title: string;
+    runtimeLabel: string;
+    runtime: string[];
+    frameworksLabel: string;
+    frameworks: string[];
+    languagesLabel: string;
+    languages: string[];
+  };
+  frontend: {
+    title: string;
+    frameworksLabel: string;
+    frameworks: string[];
+    stylingLabel: string;
+    styling: string[];
+  };
+  databases: {
+    title: string;
+    items: string[];
+  };
+  devops: {
+    title: string;
+    deploymentLabel: string;
+    deployment: string[];
+    containersLabel: string;
+    containers: string[];
+  };
+  equalsign: string;
+  coma: string;
+  colon: string;
+  openbrace: string;
+  closedbrace: string;
+  openbracket: string;
+  closedbracket: string;
+};

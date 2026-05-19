@@ -5,23 +5,10 @@ function LanguagesSection() {
   const {
     variable,
     namevariable,
-    titlefrontend,
-    onefrontendjs,
-    twofrontendjs,
-    onecss,
-    twocss,
-    titlebackend,
-    onephp,
-    php,
-    css,
-    js,
-    onebackendjs,
-    twobackendjs,
-    titledatabases,
-    onedatabase,
-    twodatabase,
-    titlemovil,
-    onemovil,
+    backend,
+    frontend,
+    databases,
+    devops,
     equalsign,
     coma,
     colon,
@@ -36,416 +23,117 @@ function LanguagesSection() {
     visible: { opacity: 1, y: 0 },
   };
 
+  const renderToken = (
+    key: string,
+    value: string,
+    className: string,
+  ) => (
+    <motion.span key={key} variants={wordAnimation} className={className}>
+      {value}
+    </motion.span>
+  );
+
+  const renderArray = (items: string[], baseKey: string) => (
+    <>
+      {renderToken(`${baseKey}-open`, openbracket, "dark:text-slate-300 text-slate-700")}
+      {items.map((item, index) => (
+        <span key={`${baseKey}-${item}`}>
+          {renderToken(
+            `${baseKey}-item-${index}`,
+            item,
+            "dark:text-sky-300 text-sky-600 font-mono",
+          )}
+          {index < items.length - 1 &&
+            renderToken(
+              `${baseKey}-comma-${index}`,
+              `${coma} `,
+              "dark:text-slate-300 text-slate-700",
+            )}
+        </span>
+      ))}
+      {renderToken(`${baseKey}-close`, closedbracket, "dark:text-slate-300 text-slate-700")}
+    </>
+  );
+
+  const renderObjectEntry = (
+    label: string,
+    items: string[],
+    indent: string,
+    baseKey: string,
+    addTrailingComma = true,
+  ) => (
+    <>
+      {renderToken(`${baseKey}-label`, label, `dark:text-teal-300 text-teal-600 font-mono ${indent}`)}
+      {renderToken(`${baseKey}-colon`, `${colon} `, "dark:text-sky-600 text-slate-700")}
+      {renderArray(items, baseKey)}
+      {addTrailingComma &&
+        renderToken(`${baseKey}-comma`, coma, "dark:text-slate-300 text-slate-700")}
+      <br />
+    </>
+  );
+
+  const renderSectionTitle = (title: string, baseKey: string) => (
+    <>
+      {renderToken(`${baseKey}-title`, title, "dark:text-teal-300 text-teal-600 font-mono pl-8")}
+      {renderToken(`${baseKey}-colon`, `${colon} `, "dark:text-sky-600 text-slate-700")}
+      {renderToken(`${baseKey}-open`, openbrace, "dark:text-slate-300 text-slate-700 font-mono")}
+      <br />
+    </>
+  );
+
   return (
     <div className="pt-16">
       <h2 className="md:text-3xl text-2xl font-bold dark:text-stone-100 text-slate-800 pb-8">
-        Languages
+        Tech Stack
       </h2>
 
       <motion.div
         className="overflow-hidden rounded-lg shadow-lg dark:bg-slate-800 bg-zinc-200/50 py-4 px-10"
         initial="hidden"
         whileInView="visible"
-        viewport={{ once: true }} // Para animar solo una vez cuando está en vista
-        transition={{ staggerChildren: 0.15 }} // Retraso entre palabras
+        viewport={{ once: true }}
+        transition={{ staggerChildren: 0.15 }}
       >
         <div className="overflow-x-auto">
           <div className="whitespace-nowrap">
-            <motion.span
-              variants={wordAnimation}
-              className="dark:text-slate-400 text-blue-500 font-normal font-mono"
-            >
-              {variable}
-            </motion.span>
-            <motion.span
-              variants={wordAnimation}
-              className="dark:text-sky-400 text-slate-600 font-normal font-mono"
-            >
-              {namevariable}
-            </motion.span>
-            <motion.span
-              variants={wordAnimation}
-              className="dark:text-sky-400 text-slate-600  font-mono"
-            >
-              {equalsign}
-            </motion.span>
-            <motion.span
-              variants={wordAnimation}
-              className="dark:text-slate-300 text-slate-700 font-mono"
-            >
-              {openbrace}
-            </motion.span>
+            {renderToken("variable", variable, "dark:text-slate-400 text-blue-500 font-normal font-mono")}
+            {renderToken("namevariable", namevariable, "dark:text-sky-400 text-slate-600 font-normal font-mono")}
+            {renderToken("equalsign", equalsign, "dark:text-sky-400 text-slate-600 font-mono")}
+            {renderToken("root-open", openbrace, "dark:text-slate-300 text-slate-700 font-mono")}
             <br />
 
-            <motion.span
-              variants={wordAnimation}
-              className="dark:text-teal-300 text-teal-600 font-mono pl-8"
-            >
-              {titlefrontend}
-            </motion.span>
-            <motion.span
-              variants={wordAnimation}
-              className="dark:text-sky-400 text-slate-700 pr-2"
-            >
-              {colon}
-            </motion.span>
-            <motion.span
-              variants={wordAnimation}
-              className="dark:text-slate-300 text-slate-700 font-mono"
-            >
-              {openbrace}
-            </motion.span>
+            {renderSectionTitle(backend.title, "backend")}
+            {renderObjectEntry(backend.runtimeLabel, backend.runtime, "pl-16", "backend-runtime")}
+            {renderObjectEntry(backend.frameworksLabel, backend.frameworks, "pl-16", "backend-frameworks")}
+            {renderObjectEntry(backend.languagesLabel, backend.languages, "pl-16", "backend-languages", false)}
+            {renderToken("backend-close", closedbrace, "dark:text-slate-300 text-slate-700 pl-8")}
+            {renderToken("backend-comma", coma, "dark:text-slate-300 text-slate-700 pr-2")}
+            <br />
             <br />
 
-            <motion.span
-              variants={wordAnimation}
-              className="dark:text-teal-300 text-teal-600 font-mono pl-16"
-            >
-              {js}
-            </motion.span>
-            <motion.span
-              variants={wordAnimation}
-              className="dark:text-sky-600 text-slate-700 pr-2"
-            >
-              {colon}
-            </motion.span>
-            <motion.span
-              variants={wordAnimation}
-              className="dark:text-slate-300 text-slate-700"
-            >
-              {openbracket}
-            </motion.span>
-            <motion.span
-              variants={wordAnimation}
-              className="dark:text-sky-300 text-sky-600 font-mono"
-            >
-              {onefrontendjs}
-            </motion.span>
-            <motion.span
-              variants={wordAnimation}
-              className="dark:text-slate-300 text-slate-700 pr-2"
-            >
-              {coma}
-            </motion.span>
-            <motion.span
-              variants={wordAnimation}
-              className="dark:text-sky-300 text-sky-600 font-mono"
-            >
-              {twofrontendjs}
-            </motion.span>
-            <motion.span
-              variants={wordAnimation}
-              className="dark:text-slate-300 text-slate-700"
-            >
-              {closedbracket}
-            </motion.span>
-            <motion.span
-              variants={wordAnimation}
-              className="dark:text-slate-300"
-            >
-              {coma}
-            </motion.span>
+            {renderSectionTitle(frontend.title, "frontend")}
+            {renderObjectEntry(frontend.frameworksLabel, frontend.frameworks, "pl-16", "frontend-frameworks")}
+            {renderObjectEntry(frontend.stylingLabel, frontend.styling, "pl-16", "frontend-styling", false)}
+            {renderToken("frontend-close", closedbrace, "dark:text-slate-300 text-slate-700 pl-8")}
+            {renderToken("frontend-comma", coma, "dark:text-slate-300 text-slate-700 pr-2")}
+            <br />
             <br />
 
-            <motion.span
-              variants={wordAnimation}
-              className="dark:text-teal-300 text-teal-600 font-mono pl-16"
-            >
-              {css}
-            </motion.span>
-            <motion.span
-              variants={wordAnimation}
-              className="dark:text-sky-600 text-slate-700 pr-2"
-            >
-              {colon}
-            </motion.span>
-            <motion.span
-              variants={wordAnimation}
-              className="dark:text-slate-300"
-            >
-              {openbracket}
-            </motion.span>
-            <motion.span
-              variants={wordAnimation}
-              className="dark:text-sky-300 text-sky-600 font-mono"
-            >
-              {onecss}
-            </motion.span>
-            <motion.span
-              variants={wordAnimation}
-              className="dark:text-slate-300 text-slate-700 pr-2"
-            >
-              {coma}
-            </motion.span>
-            <motion.span
-              variants={wordAnimation}
-              className="dark:text-sky-300 text-sky-600 font-mono"
-            >
-              {twocss}
-            </motion.span>
-            <motion.span
-              variants={wordAnimation}
-              className="dark:text-slate-300 text-slate-700"
-            >
-              {closedbracket}
-            </motion.span>
-            <motion.span
-              variants={wordAnimation}
-              className="dark:text-slate-300 pr-2"
-            >
-              {coma}
-            </motion.span>
+            {renderToken("databases-title", databases.title, "dark:text-teal-300 text-teal-600 font-mono pl-8")}
+            {renderToken("databases-colon", `${colon} `, "dark:text-sky-600 text-slate-700")}
+            {renderArray(databases.items, "databases")}
+            {renderToken("databases-comma", coma, "dark:text-slate-300 text-slate-700 pr-2")}
             <br />
-            <motion.span
-              variants={wordAnimation}
-              className="dark:text-slate-300 text-slate-700 pl-8"
-            >
-              {closedbrace}
-            </motion.span>
-            <motion.span
-              variants={wordAnimation}
-              className="dark:text-slate-300 text-slate-700 pr-2"
-            >
-              {coma}
-            </motion.span>
             <br />
 
-            <motion.span
-              variants={wordAnimation}
-              className="dark:text-teal-300 text-teal-600 font-mono pl-8"
-            >
-              {titlebackend}
-            </motion.span>
-            <motion.span
-              variants={wordAnimation}
-              className="dark:text-sky-600 text-slate-700 pr-2"
-            >
-              {colon}
-            </motion.span>
-            <motion.span
-              variants={wordAnimation}
-              className="dark:text-slate-300 text-slate-700 font-mono"
-            >
-              {openbrace}
-            </motion.span>
-            <br />
-            <motion.span
-              variants={wordAnimation}
-              className="dark:text-teal-300 text-teal-600 font-mono pl-16"
-            >
-              {php}
-            </motion.span>
-            <motion.span
-              variants={wordAnimation}
-              className="dark:text-sky-600 text-slate-700 pr-2"
-            >
-              {colon}
-            </motion.span>
-            <motion.span
-              variants={wordAnimation}
-              className="dark:text-slate-300 text-slate-700"
-            >
-              {openbracket}
-            </motion.span>
-            <motion.span
-              variants={wordAnimation}
-              className="dark:text-sky-300 text-sky-600"
-            >
-              {onephp}
-            </motion.span>
-            <motion.span
-              variants={wordAnimation}
-              className="dark:text-slate-300 text-slate-700"
-            >
-              {closedbracket}
-            </motion.span>
-            <motion.span
-              variants={wordAnimation}
-              className="dark:text-slate-300 text-slate-700 pr-2"
-            >
-              {coma}
-            </motion.span>
-            <br />
-            <motion.span
-              variants={wordAnimation}
-              className="dark:text-teal-300 text-teal-600 font-mono pl-16"
-            >
-              {js}
-            </motion.span>
-            <motion.span
-              variants={wordAnimation}
-              className="dark:text-sky-600 text-slate-700 pr-2"
-            >
-              {colon}
-            </motion.span>
-            <motion.span
-              variants={wordAnimation}
-              className="dark:text-slate-300 text-slate-700"
-            >
-              {openbracket}
-            </motion.span>
-            <motion.span
-              variants={wordAnimation}
-              className="dark:text-sky-300 text-sky-600 font-mono"
-            >
-              {onebackendjs}
-            </motion.span>
-            <motion.span
-              variants={wordAnimation}
-              className="dark:text-slate-300 text-slate-700 pr-2"
-            >
-              {coma}
-            </motion.span>
-            <motion.span
-              variants={wordAnimation}
-              className="dark:text-sky-300 text-sky-600 font-mono"
-            >
-              {twobackendjs}
-            </motion.span>
-            <motion.span
-              variants={wordAnimation}
-              className="dark:text-slate-300 text-slate-700"
-            >
-              {closedbracket}
-            </motion.span>
-            <motion.span
-              variants={wordAnimation}
-              className="dark:text-slate-300 text-slate-700 pr-2"
-            >
-              {coma}
-            </motion.span>
-            <br />
-            <motion.span
-              variants={wordAnimation}
-              className="dark:text-slate-300 text-slate-700 pl-8"
-            >
-              {closedbrace}
-            </motion.span>
-            <motion.span
-              variants={wordAnimation}
-              className="dark:text-slate-300 text-slate-700 pr-2"
-            >
-              {coma}
-            </motion.span>
+            {renderSectionTitle(devops.title, "devops")}
+            {renderObjectEntry(devops.deploymentLabel, devops.deployment, "pl-16", "devops-deployment")}
+            {renderObjectEntry(devops.containersLabel, devops.containers, "pl-16", "devops-containers", false)}
+            {renderToken("devops-close", closedbrace, "dark:text-slate-300 text-slate-700 pl-8")}
             <br />
 
-            <motion.span
-              variants={wordAnimation}
-              className="dark:text-teal-300 text-teal-600 font-mono pl-8"
-            >
-              {titledatabases}
-            </motion.span>
-            <motion.span
-              variants={wordAnimation}
-              className="dark:text-sky-600 text-slate-700 pr-2"
-            >
-              {colon}
-            </motion.span>
-            <motion.span
-              variants={wordAnimation}
-              className="dark:text-slate-300 text-slate-700"
-            >
-              {openbracket}
-            </motion.span>
-            <motion.span
-              variants={wordAnimation}
-              className="dark:text-sky-300 text-sky-600 font-mono"
-            >
-              {onedatabase}
-            </motion.span>
-            <motion.span
-              variants={wordAnimation}
-              className="dark:text-slate-300 text-slate-700 pr-2"
-            >
-              {coma}
-            </motion.span>
-            <motion.span
-              variants={wordAnimation}
-              className="dark:text-sky-300 text-sky-600 font-mono"
-            >
-              {twodatabase}
-            </motion.span>
-            <motion.span
-              variants={wordAnimation}
-              className="dark:text-slate-300 text-slate-700"
-            >
-              {closedbracket}
-            </motion.span>
-            <motion.span
-              variants={wordAnimation}
-              className="dark:text-slate-300 text-slate-700 pr-2"
-            >
-              {coma}
-            </motion.span>
-            <br />
-
-            <motion.span
-              variants={wordAnimation}
-              className="dark:text-teal-300 text-teal-600 font-mono pl-8"
-            >
-              {titlemovil}
-            </motion.span>
-            <motion.span
-              variants={wordAnimation}
-              className="dark:text-sky-600 text-slate-700 pr-2"
-            >
-              {colon}
-            </motion.span>
-            <motion.span
-              variants={wordAnimation}
-              className="dark:text-slate-300 text-slate-700 font-mono"
-            >
-              {openbrace}
-            </motion.span>
-            <br />
-            <motion.span
-              variants={wordAnimation}
-              className="dark:text-teal-300 text-teal-600 font-mono pl-16"
-            >
-              {js}
-            </motion.span>
-            <motion.span
-              variants={wordAnimation}
-              className="dark:text-sky-600 text-slate-700 pr-2"
-            >
-              {colon}
-            </motion.span>
-            <motion.span
-              variants={wordAnimation}
-              className="dark:text-slate-300"
-            >
-              {openbracket}
-            </motion.span>
-            <motion.span
-              variants={wordAnimation}
-              className="dark:text-sky-300 text-sky-600 font-mono"
-            >
-              {onemovil}
-            </motion.span>
-            <motion.span
-              variants={wordAnimation}
-              className="dark:text-slate-300 text-slate-700"
-            >
-              {closedbracket}
-            </motion.span>
-            <br />
-
-            <motion.span
-              variants={wordAnimation}
-              className="dark:text-slate-300 text-slate-700 pl-8"
-            >
-              {closedbrace}
-            </motion.span>
-            <br />
-            <motion.span
-              variants={wordAnimation}
-              className="dark:text-slate-300 text-slate-700"
-            >
-              {closedbrace}
-            </motion.span>
-            <br />
-
-            {/* Similar wrapping for other segments */}
+            {renderToken("root-close", closedbrace, "dark:text-slate-300 text-slate-700")}
+            {renderToken("semicolon", ";", "dark:text-slate-300 text-slate-700")}
           </div>
         </div>
       </motion.div>

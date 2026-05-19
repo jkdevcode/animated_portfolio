@@ -1,7 +1,6 @@
 import {
   ExpressSVG,
   JavascriptSVG,
-  ToDoListSVG,
   MysqlSVG,
   ReactSVG,
   ShadcnLandingSVG,
@@ -73,7 +72,7 @@ export const ProjectList: ProjectModel[] = [
       },
     ],
     description:
-      "A full-stack expense management application built with a production-ready approach. It features a decoupled architecture, full Dockerization, automated CI/CD, JWT authentication, and report generation. Designed to simulate a real-world deployment and scalability environment.",
+      "A full-stack expense management application with a backend built around NestJS, Prisma, and MySQL. It includes JWT authentication, report generation, Docker-based setup, automated CI/CD, and a structure designed to keep the API and data layer easy to maintain.",
     imgUrl: "videos/trackmyexpenses.webp",
     videoUrl: "",
     githubUrl: "https://github.com/jkdevcode/trackmyexpenses",
@@ -118,37 +117,38 @@ export const ProjectList: ProjectModel[] = [
       },
     ],
     description:
-      "Project that facilitates pet adoption, allowing users to adopt and administrators to manage records and adoptions. Includes notifications and graphics on the status of pets.",
+      "A pet adoption platform with an Express and MySQL backend that handles adoption records, admin management, and application data flow between clients and services.",
     imgUrl: "videos/adopt-pets.webp",
     videoUrl: "videos/loco.mp4",
     githubUrl: "https://github.com/jkdevcode/PurrfectMatch_full_app",
     websiteUrl: "NONE",
   },
-  {
-    icon: <ToDoListSVG />,
-    title: "To Do List",
-    subtitle: ". . .",
-    technologies: [
-      {
-        name: "React",
-        icon: <ReactSVG color="#61DAFB" size={16} />,
-      },
-      {
-        name: "TypeScript",
-        icon: <TypescriptSVG color="#3178C6" size={16} />,
-      },
-      {
-        name: "Tailwind",
-        icon: <TailwindSVG color="#06B6D4" size={16} />,
-      },
-    ],
-    description:
-      "Customizable Task Project. The app allows you to easily add, delete, and view tasks. It also features a modern, responsive design that improves the user experience on any device.",
-    imgUrl: "videos/to-do-list.webp",
-    videoUrl: "videos/to-do-list.mp4",
-    githubUrl: "https://github.com/jkdevcode/pending_tasks_react_ts",
-    websiteUrl: "https://jkdevcode.github.io/pending_tasks_react_ts",
-  },
+  // Archived from public portfolio UI.
+  // {
+  //   icon: <ToDoListSVG />,
+  //   title: "To Do List",
+  //   subtitle: ". . .",
+  //   technologies: [
+  //     {
+  //       name: "React",
+  //       icon: <ReactSVG color="#61DAFB" size={16} />,
+  //     },
+  //     {
+  //       name: "TypeScript",
+  //       icon: <TypescriptSVG color="#3178C6" size={16} />,
+  //     },
+  //     {
+  //       name: "Tailwind",
+  //       icon: <TailwindSVG color="#06B6D4" size={16} />,
+  //     },
+  //   ],
+  //   description:
+  //     "Customizable Task Project. The app allows you to easily add, delete, and view tasks. It also features a modern, responsive design that improves the user experience on any device.",
+  //   imgUrl: "videos/to-do-list.webp",
+  //   videoUrl: "videos/to-do-list.mp4",
+  //   githubUrl: "https://github.com/jkdevcode/pending_tasks_react_ts",
+  //   websiteUrl: "https://jkdevcode.github.io/pending_tasks_react_ts",
+  // },
   {
     icon: <TasksApiSVG />,
     title: "Task API",
@@ -180,7 +180,7 @@ export const ProjectList: ProjectModel[] = [
       },
     ],
     description:
-      "Task management project in NestJS with Prisma, allowing for intuitive CRUD operations. Includes a RESTful API documented with Swagger for easy integration with other systems.",
+      "Task management API built with NestJS, Prisma, and MySQL. It focuses on backend CRUD flows, database access through Prisma, and Swagger documentation for clear API integration.",
     imgUrl: "videos/nestjs-tasks.webp",
     videoUrl: "",
     githubUrl: "https://github.com/jkdevcode/nestjs-tasks-crud",

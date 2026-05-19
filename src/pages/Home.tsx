@@ -21,7 +21,7 @@ function Home() {
 
   return (
     <>
-      <Seo title="Home - Dario Zamora" description="Hi, I'm Dario and you've found my cozy place on the Internet. Here you can find information about my Internet activity and much more." />
+      <Seo title="Home - Dario Zamora" description="Backend engineer focused on Node.js, TypeScript, NestJS, APIs, MySQL, and Docker, with full stack projects built around practical backend systems." />
       <main className="text-foreground bg-background min-h-screen px-6 sm:px-10 md:px-16 lg:px-40 xl:px-60">
         <NavbarSection />
         <ProfileSection />

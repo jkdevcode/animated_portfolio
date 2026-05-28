@@ -1,6 +1,6 @@
 # 👨‍💻 Animated Portfolio
 
-A highly interactive and animated personal portfolio website built with **React**, **Vite**, **Framer Motion**, and **Tailwind CSS**. It features a unique code-style skills display, smooth page transitions, and a polished dark/light mode.
+A personal portfolio built with **React**, **TypeScript**, **Vite**, **Framer Motion**, and **Tailwind CSS**. The project focuses on a maintainable frontend structure, polished motion design, responsive layouts, and a deployment-ready setup suited for a fullstack or backend-oriented developer.
 
 [![Live Demo](https://img.shields.io/badge/Live_Demo-%23000000?style=for-the-badge&logo=vercel&logoColor=white)](https://josedvargas.vercel.app)
 
@@ -14,27 +14,28 @@ A highly interactive and animated personal portfolio website built with **React*
 
 ## ✨ Features
 
-- 🎨 **Modern Design** - Sleek UI with **Tailwind CSS** and **NextUI**.
-- 🌓 **Dark/Light Mode** - Fully adaptable theme with instant toggle.
-- ⚡ **Smooth Animations** - Powered by **Framer Motion** and **React Spring** for fluid transitions.
-- 📱 **Fully Responsive** - Optimized for mobile, tablet, and desktop devices.
-- 🧩 **Code-Style Skills** - Creative presentation of programming languages mimicking an IDE.
-- 🔍 **SEO Optimized** - Integrated with **React Helmet Async** for better search visibility.
-- 🧭 **Seamless Navigation** - Client-side routing with **React Router v7**.
+- 🎨 **Structured UI system** — Built with **Tailwind CSS** and **NextUI** for consistent, composable styling.
+- 🌓 **Theme switching** — Persistent dark/light mode with instant UI updates.
+- ⚡ **Motion-driven experience** — Uses **Framer Motion** and **React Spring** for page transitions and subtle interface motion.
+- 📱 **Responsive layout** — Designed to adapt cleanly across mobile, tablet, and desktop screens.
+- 🧩 **Developer-style skills section** — Presents technical skills in a code-inspired format that matches the portfolio identity.
+- 🔍 **SEO-friendly setup** — Integrates **React Helmet Async** for document metadata and improved search presentation.
+- 🧭 **Client-side routing** — Organized with **React Router v7** for a modular, page-based structure.
 
 ---
 
 ## 🚀 Quick Start
 
 ### Prerequisites
-- Node.js 18+ 
+
+- Node.js 18+
 - npm or yarn
 
 ### Installation
 
 ```bash
 # Clone the repository
-git clone https://github.com/yourusername/animated_portfolio.git
+git clone https://github.com/jkdevcode/animated_portfolio.git
 cd animated_portfolio
 
 # Install dependencies
@@ -47,7 +48,7 @@ npm run dev
 npm run build
 ```
 
-The app will be available at `http://localhost:5173`
+The app will be available at `http://localhost:5173`.
 
 ---
 
@@ -57,17 +58,17 @@ The app will be available at `http://localhost:5173`
 animated_portfolio/
 ├── src/
 │   ├── components/
-│   │   ├── LanguagesSection.tsx  # Animated code-style skills display
-│   │   ├── Navbar.tsx            # Responsive navigation bar
-│   │   └── ThemeToggle.tsx       # Dark/Light mode switcher
+│   │   ├── LanguagesSection.tsx  # Code-style skills presentation
+│   │   ├── Navbar.tsx            # Responsive navigation
+│   │   └── ThemeToggle.tsx       # Theme switching logic
 │   ├── pages/
-│   │   ├── Home.tsx              # Main landing page
+│   │   ├── Home.tsx              # Landing page
 │   │   ├── Projects.tsx          # Project showcase
-│   │   └── Contact.tsx           # Contact and details
+│   │   └── Contact.tsx           # Contact and profile details
 │   ├── mocks/
-│   │   └── mock-languages.ts     # Data for skills section
-│   ├── App.tsx                   # Main router configuration
-│   └── main.tsx                  # Entry point with Theme & UI providers
+│   │   └── mock-languages.ts     # Skills content source
+│   ├── App.tsx                   # Application routing
+│   └── main.tsx                  # App bootstrap and providers
 ├── public/                       # Static assets
 ├── package.json
 ├── vite.config.ts
@@ -80,14 +81,26 @@ animated_portfolio/
 
 | Technology | Purpose |
 |-----------|---------|
-| **React 18** | Core UI library |
-| **Vite** | Blazing fast build tool |
-| **TypeScript** | Static type safety |
-| **Tailwind CSS** | Utility-first styling |
-| **NextUI** | Beautiful UI components |
-| **Framer Motion** | Complex animations & gestures |
-| **React Spring** | Physics-based animations |
-| **React Helmet Async** | Head management (SEO) |
+| **React 18** | Component-based UI architecture |
+| **Vite** | Development and production build pipeline |
+| **TypeScript** | Strong typing for maintainability and refactoring |
+| **Tailwind CSS** | Utility-first styling system |
+| **NextUI** | Accessible and reusable UI primitives |
+| **Framer Motion** | Page transitions and interaction animations |
+| **React Spring** | Physics-based motion for selected UI effects |
+| **React Helmet Async** | Metadata management for SEO |
+
+---
+
+## 🧠 Technical Decisions
+
+- **React + TypeScript** were chosen to keep the codebase predictable, easier to scale, and safer to refactor over time.
+- **Vite** keeps local development fast and supports a lightweight production build for static hosting.
+- **Tailwind CSS** reduces style drift and keeps layout decisions close to the component layer.
+- **Framer Motion** provides a clean abstraction for route transitions and interface motion without overcomplicating the component tree.
+- **React Router v7** keeps the portfolio organized as a set of focused views instead of a single monolithic page.
+- **Content is partially data-driven** through mock files, which makes sections like skills easier to maintain and update.
+- **SEO metadata** is handled explicitly so the project reads well when shared and deployed publicly.
 
 ---
 
@@ -95,7 +108,7 @@ animated_portfolio/
 
 ### Update Skills
 
-To modify the "Languages" section that looks like code, edit `src/mocks/mock-languages.ts`:
+To modify the code-style "Languages" section, edit `src/mocks/mock-languages.ts`:
 
 ```typescript
 export const LanguageMock = {
@@ -109,30 +122,37 @@ export const LanguageMock = {
 
 ### Customize Theme
 
-The theme logic is handled in `src/components/ThemeToggle.tsx` and initialized in `src/main.tsx`. Tailor your color palette in `tailwind.config.js`.
+Theme behavior is handled in `src/components/ThemeToggle.tsx` and initialized in `src/main.tsx`. Update the color palette in `tailwind.config.js` to align the visual system with your personal brand.
 
 ---
 
-## 📦 Build & Deploy
+## 📦 Build, Test & Deploy
+
+### Local build
 
 ```bash
 # Build for production
 npm run build
 
-# Preview locally
+# Preview the production bundle locally
 npm run preview
 
-# Lint code
+# Lint the codebase
 npm run lint
 ```
 
-Deploy easily to **Vercel**, **Netlify**, or plain static hosting.
+### Deployment & Hosting
+
+- Optimized for static deployment on **Vercel**.
+- Also compatible with **Netlify** and other static hosting providers.
+- The live deployment is available here: https://josedvargas.vercel.app
 
 ---
 
 ## 📞 Support
 
 For questions or opportunities, feel free to reach out:
+
 - 📧 Email: dajozavargas@gmail.com
 - 🐙 GitHub: [jkdevcode](https://github.com/jkdevcode)
 
